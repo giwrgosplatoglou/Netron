@@ -8,8 +8,9 @@ Net_Help = """                                                        └─> Ne
                                                         │ 1. Run Netron Networks
                                                         │ 2. Run BLE Networks
                                                         │ 3. Attacks List
-                                                        │ Q. Quit Netron
+                                                        │ G. Open Netron GUI
                                                         │ F. Help
+                                                        │ Q. Quit Netron
                                                         └─> 
 """
 
