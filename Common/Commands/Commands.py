@@ -1,6 +1,7 @@
 import sys
 import subprocess
 import time
+import webbrowser
 
 Net_Help = """                                                        └─> Netron Help Menu
                                                         ┌───────────────────────┐
