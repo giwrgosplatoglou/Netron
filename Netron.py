@@ -3,7 +3,7 @@ import time
 import webbrowser
 import Common.Banners.Banner as Banner
 import Common.Apps.Network as Network
-import Common.Commands as Commands
+import Common.Commands.Commands as Commands
 
 
 def Netron():

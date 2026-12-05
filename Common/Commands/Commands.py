@@ -2,7 +2,7 @@ import sys
 import subprocess
 import time
 import webbrowser
-
+from Common.Gui import Gui as GUI
 Net_Help = """                                                        └─> Netron Help Menu
                                                         ┌───────────────────────┐
                                                         │ 1. Run Netron Networks
@@ -27,5 +27,12 @@ def handle(cmd):
     if command in ("exit", "q", "quit"):
         print("                                                        └─> Exiting Netron...")
         sys.exit(0)
+
+    if  command in ("g", "gui"):
+        print("                                                        └─> Opening Netron GUI...")
+        time.sleep(0.5)
+        subprocess.run('clear', shell=True)
+        GUI.open_gui()
+        return True
 
     return False
