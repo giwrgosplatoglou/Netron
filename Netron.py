@@ -11,10 +11,10 @@ def Netron():
         print("                                                                 Thinking...")
         time.sleep(0.2)
         subprocess.run('clear', shell=True)
-        print(Banner.mainbanner)
-        netron_inp = input("                                                        ┌─> ")
+        print(Banner.Main_Banner)
+        Netron_Inp = input("                                                        ┌─> ")
 
-        if Commands.handle(netron_inp):
+        if Commands.handle(Netron_Inp):
             continue
 
 if __name__ == "__main__":

@@ -3,58 +3,9 @@ import subprocess
 import time
 import webbrowser
 from Common.Apps import Network
+from Common.Banners.Banner import Main_Banner
 from Common.Gui import Gui as GUI
-
-Help = """                                                            └─> Help on what?
-                                                        ┌──────────────────────────┐
-                                                        │1.   ---  Networks ---     │ 
-                                                        │2.   ---   Tools   ---     │
-                                                        │3.   ---    ...    ---     │ 
-                                                        │4.   ---    ...    ---     │
-                                                        │5.   ---    ...    ---     │ 
-                                                        │6.   ---    ...    ---     │
-                                                        │7.   ---    ...    ---     │  
-                                                        │8.   ---    ...    ---     │  
-                                                        │9.   ---    ...    ---     │    
-                                                        │10.  ---    ...    ---     │ 
-                                                        │11.  ---    ...    ---     │   
-                                                        │12.  ---Quit Netron---            
-                                                        └─>
-"""
-
-Net_Help = """                                                        └─> Help on what?
-                                                        ┌──────────────────────────┐
-                                                        │1.   ---  Networks ---     │ 
-                                                        │2.   ---   Tools   ---     │
-                                                        │3.   ---    ...    ---     │ 
-                                                        │4.   ---    ...    ---     │
-                                                        │5.   ---    ...    ---     │ 
-                                                        │6.   ---    ...    ---     │
-                                                        │7.   ---    ...    ---     │  
-                                                        │8.   ---    ...    ---     │  
-                                                        │9.   ---    ...    ---     │    
-                                                        │10.  ---    ...    ---     │ 
-                                                        │11.  ---    ...    ---     │   
-                                                        │12.  ---Quit Netron---            
-                                                        └─>
-"""
-
-Tools_Help = """                                                        └─> Help on what?
-                                                        ┌──────────────────────────┐
-                                                        │1.   ---  Networks ---     │ 
-                                                        │2.   ---   Tools   ---     │
-                                                        │3.   ---    ...    ---     │ 
-                                                        │4.   ---    ...    ---     │
-                                                        │5.   ---    ...    ---     │ 
-                                                        │6.   ---    ...    ---     │
-                                                        │7.   ---    ...    ---     │  
-                                                        │8.   ---    ...    ---     │  
-                                                        │9.   ---    ...    ---     │    
-                                                        │10.  ---    ...    ---     │ 
-                                                        │11.  ---    ...    ---     │   
-                                                        │12.  ---Quit Netron---            
-                                                        └─>
-"""
+from Common.Commands.Help.Helps import Net_Help as Net_Help , Tools_Help as Tools_Help
 
 
 def handle(cmd):
@@ -63,12 +14,17 @@ def handle(cmd):
 
     if main_inp in ("f", "help", "?", "h"):
         print(Net_Help)
-        helpchoose = input("                                                        └─> ")
-        if helpchoose == "1":
+        help_choose = input("                                                        └─> ")
+        if help_choose == "1":
+            subprocess.run('clear', shell=True)
+            print(Main_Banner)
             print(Net_Help)
-            time.sleep(0.5)
-        elif helpchoose == "2":
+            help_choose = input("                                                        └─> ")
+        elif help_choose == "2":
+            subprocess.run('clear', shell=True)
+            print(Main_Banner)
             print(Tools_Help)
+            help_choose = input("                                                        └─> ")
         else:
             print("                                                                 └─> Invalid choice.")
             return True

@@ -34,11 +34,11 @@ def Netron():
 
     while True:
         subprocess.run('clear', shell=True)
-        print(NetBanner.netbanner)
+        print(NetBanner.Net_Banner)
         print ("                                                        > Netron Networks Connected")
         time.sleep(0.3)
         subprocess.run('clear', shell=True)
-        print(NetBanner.netbanner)
+        print(NetBanner.Net_Banner)
         Network = input("                                                        ┌─> ")
 
         if Commands.handle(Network):
