@@ -17,3 +17,9 @@ env/
 .idea/
 *.swp
 .DS_Store
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+.venv-build/

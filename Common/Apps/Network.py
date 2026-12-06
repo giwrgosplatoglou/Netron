@@ -2,7 +2,7 @@ import webbrowser
 import time
 import subprocess
 import Common.Banners.NetBanner as NetBanner
-import Common.Commands as Commands
+import Common.Commands.Commands as Commands
 
 
 def NetTest():
