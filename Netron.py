@@ -5,7 +5,7 @@ import Common.Banners.Banner as Banner
 import Common.Apps.Network as Network
 import Common.Commands.Commands as Commands
 
-def Netron():
+def Netron_Loop():
 
     while True:
         print("                                                                 Thinking...")
@@ -18,5 +18,5 @@ def Netron():
             continue
 
 if __name__ == "__main__":
-    Netron()
+    Netron_Loop()
 
