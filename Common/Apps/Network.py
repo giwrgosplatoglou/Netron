@@ -5,7 +5,7 @@ import Common.Banners.NetBanner as NetBanner
 import Common.Commands.Commands as Commands
 
 
-def NetTest():
+def Net_Test():
     print ("                                                        ┌─> Netron Networks Test Started")
     time.sleep(0.2)
     try:
@@ -17,25 +17,24 @@ def NetTest():
      time.sleep(3)
      return
     else:
-        print ("                                                     └─> Netron Networks Test Failed")
+        print ("                                                        └─> Netron Networks Test Failed")
         time.sleep(2)
 
 
-def NetworkStartup():
-    NetTest()
+def Network_Boot():
+    Net_Test()
     print ("                                                        ┌─> Netron Networks Connecting")
     time.sleep(0.2)
-    Netron()
+    Netron_Net_Loop()
 
 
 
-def Netron():
+def Netron_Net_Loop():
     print ("                                                        └─> Netron Networks Connected")
 
     while True:
         subprocess.run('clear', shell=True)
         print(NetBanner.Net_Banner)
-        print ("                                                        > Netron Networks Connected")
         time.sleep(0.3)
         subprocess.run('clear', shell=True)
         print(NetBanner.Net_Banner)
