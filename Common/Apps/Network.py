@@ -3,34 +3,30 @@ import time
 import subprocess
 import Common.Banners.NetBanner as NetBanner
 import Common.Commands.Commands as Commands
+from Common.Storage.Stored import Connected_Msg2, Connecting_Msg1, Done_Msg2, Exec_Failed_Msg2, Exec_Msg1, InpMsg
 
 
 def Net_Test():
-    print ("                                                        ┌─> Netron Networks Test Started")
+    print (Exec_Msg1)
     time.sleep(0.2)
     try:
      opened = webbrowser.open("http://localhost:8080")
     except Exception:
      opened = False
     if opened:
-     print ("                                                        └─> Netron Networks Test Executed") 
+     print (Done_Msg2)
      time.sleep(3)
      return
     else:
-        print ("                                                        └─> Netron Networks Test Failed")
+        print (Exec_Failed_Msg2)
         time.sleep(2)
 
-
-def Network_Boot():
-    Net_Test()
-    print ("                                                        ┌─> Netron Networks Connecting")
-    time.sleep(0.2)
-    Netron_Net_Loop()
 
 
 
 def Netron_Net_Loop():
-    print ("                                                        └─> Netron Networks Connected")
+    print (Connected_Msg2)
+    time.sleep(0.3)
 
     while True:
         subprocess.run('clear', shell=True)
@@ -38,7 +34,7 @@ def Netron_Net_Loop():
         time.sleep(0.3)
         subprocess.run('clear', shell=True)
         print(NetBanner.Net_Banner)
-        Network = input("                                                        ┌─> ")
+        Network = input(InpMsg)
 
         if Commands.handle(Network):
             continue
@@ -47,4 +43,10 @@ def Netron_Net_Loop():
            pass
 
 
+
+def Network_Boot():
+    Net_Test()
+    print (Connecting_Msg1)
+    time.sleep(0.2)
+    Netron_Net_Loop()
 

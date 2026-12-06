@@ -6,6 +6,7 @@ from Common.Apps import Network
 from Common.Banners.Banner import Main_Banner
 from Common.Gui import Gui as GUI
 from Common.Commands.Help.Helps import List_Help, Net_Help as Net_Help , Tools_Help as Tools_Help
+from Common.Storage.Stored import Done_Msg1, Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
 
 
 def handle(cmd):
@@ -15,44 +16,47 @@ def handle(cmd):
 
     if Main_Inp in ("f", "help", "?", "h"):
         print(List_Help)
-        Help_Choose = input("                                                        └─> ")
+        Help_Choose = input(InpMsg)
         if Help_Choose in ("1", "Network", "Networks", "net", "internet", "wifi"):
             subprocess.run('clear', shell=True)
             print(Main_Banner)
             print(List_Help)
-            Help_Choose = input("                                                        └─> ")
+            Help_Choose = input(InpMsg)
         elif Help_Choose in ("2", "tools", "tool", "utilities", "utility", "apps", "applications"):
             subprocess.run('clear', shell=True)
             print(Main_Banner)
             print(Tools_Help)
-            Help_Choose = input("                                                        └─> ")
+            Help_Choose = input(InpMsg)
         else:
-            print("                                                                 └─> Invalid choice.")
+            print(Invalid_Msg1)
             return True
     if Main_Inp in ("exit", "q", "quit", "close", "stop", "end", "shutdown", "terminate",
                     "abort", "kill", "halt", "poweroff", "power down", "turn off", "shut down",
                       "turn off", "power off", "shutdown now", "halt now", "terminate now", "abort now",
                         "kill now", "stop now", "end now", "close now", "off"):
         
-        print("                                                        └─> Exiting Netron...")
+        print(Exiting_Msg1)
         sys.exit(0)
     if  Main_Inp in ("g", "gui"):
-        print("                                                        └─> Opening Netron GUI...")
+        print(Exec_Msg1)
         time.sleep(0.5)
         subprocess.run(['clear'], shell=True)
         GUI.open_gui()
         return True
     if Main_Inp in ("net", "network", "networks", "wifi", "internet", "connect"):
-        print("                                                        └─> Booting Netron Networks...")
-        time.sleep(0.5)
         Network.Network_Boot()
         return True
-    if Main_Inp in ("tools", "tool", "utilities", "utility", "apps", "applications"):
-        print("                                                        └─> Booting Netron Tools...")
+    if Main_Inp in ("tools", "tool"):
+        print(Exec_Msg1)
         time.sleep(0.5)
-        subprocess.run(['clear'], shell=True)
-        print("                                                        └─> Netron Tools are not yet implemented.")
-        time.sleep(1.5)
+        print(Done_Msg2)
+        time.sleep(0.3)
+        return True
+    if Main_Inp in ("tools -l", "tool -l"):
+        print(Exec_Msg1)
+        time.sleep(0.5)
+        print(Done_Msg2)                                                                                                                                                                    
+        time.sleep(0.3)
         return True
 
     return False

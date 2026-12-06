@@ -4,6 +4,7 @@ import webbrowser
 import Common.Banners.Banner as Banner
 import Common.Apps.Network as Network
 import Common.Commands.Commands as Commands
+from Common.Storage.Stored import InpMsg
 
 def Netron_Loop():
 
@@ -12,7 +13,7 @@ def Netron_Loop():
         time.sleep(0.2)
         subprocess.run('clear', shell=True)
         print(Banner.Main_Banner)
-        Netron_Inp = input("                                                        ┌─> ")
+        Netron_Inp = input(InpMsg)
 
         if Commands.handle(Netron_Inp):
             continue
