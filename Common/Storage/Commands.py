@@ -1,32 +1,32 @@
 import sys
 import subprocess
 import time
-import webbrowser
 from Common.Apps import Network
-from Common.Banners.Banner import Main_Banner
+from Common.Tui.Banners.Banner import Main_Banner
 from Common.Gui import Gui as GUI
-from Common.Commands.Help.Helps import List_Help, Net_Help as Net_Help , Tools_Help as Tools_Help
-from Common.Storage.Stored import Done_Msg1, Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
+from Common.Tui.Lists import List_Help, Net_Help, Tools_Help
+from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
 
+# Inputs that leave a submenu and return to the main menu.
+BACK_INPUTS = ("back", "b", "return")
 
 def handle(cmd):
     """Run a global command (help/exit) and return True if it was handled."""
     Main_Inp = cmd.strip().lower()
-    Help_Choose = cmd.strip().lower()
 
     if Main_Inp in ("f", "help", "?", "h"):
         print(List_Help)
-        Help_Choose = input(InpMsg)
-        if Help_Choose in ("1", "Network", "Networks", "net", "internet", "wifi"):
+        Help_Choose = input(InpMsg).strip().lower()
+        if Help_Choose in ("1", "network", "networks", "net", "internet", "wifi"):
             subprocess.run('clear', shell=True)
             print(Main_Banner)
-            print(List_Help)
-            Help_Choose = input(InpMsg)
+            print(Net_Help)
         elif Help_Choose in ("2", "tools", "tool", "utilities", "utility", "apps", "applications"):
             subprocess.run('clear', shell=True)
             print(Main_Banner)
             print(Tools_Help)
-            Help_Choose = input(InpMsg)
+        elif Help_Choose in ("",) + BACK_INPUTS:
+            return True
         else:
             print(Invalid_Msg1)
             return True
@@ -47,15 +47,15 @@ def handle(cmd):
         Network.Network_Boot()
         return True
     if Main_Inp in ("tools", "tool"):
+        from Common.Apps.Tools import Tools_Loop
         print(Exec_Msg1)
         time.sleep(0.5)
-        print(Done_Msg2)
-        time.sleep(0.3)
+        Tools_Loop()
         return True
     if Main_Inp in ("tools -l", "tool -l"):
         print(Exec_Msg1)
         time.sleep(0.5)
-        print(Done_Msg2)                                                                                                                                                                    
+        print(Done_Msg2)
         time.sleep(0.3)
         return True
 

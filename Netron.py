@@ -1,9 +1,9 @@
 import subprocess
 import time
 import webbrowser
-import Common.Banners.Banner as Banner
+import Common.Tui.Banners.Banner as Banner
 import Common.Apps.Network as Network
-import Common.Commands.Commands as Commands
+import Common.Storage.Commands as Commands
 from Common.Storage.Stored import InpMsg
 
 def Netron_Loop():
