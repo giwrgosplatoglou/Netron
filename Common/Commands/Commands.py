@@ -39,6 +39,23 @@ Net_Help = """                                                        └─> He
                                                         └─>
 """
 
+Tools_Help = """                                                        └─> Help on what?
+                                                        ┌──────────────────────────┐
+                                                        │1.   ---  Networks ---     │ 
+                                                        │2.   ---   Tools   ---     │
+                                                        │3.   ---    ...    ---     │ 
+                                                        │4.   ---    ...    ---     │
+                                                        │5.   ---    ...    ---     │ 
+                                                        │6.   ---    ...    ---     │
+                                                        │7.   ---    ...    ---     │  
+                                                        │8.   ---    ...    ---     │  
+                                                        │9.   ---    ...    ---     │    
+                                                        │10.  ---    ...    ---     │ 
+                                                        │11.  ---    ...    ---     │   
+                                                        │12.  ---Quit Netron---            
+                                                        └─>
+"""
+
 
 def handle(cmd):
     """Run a global command (help/exit) and return True if it was handled."""
@@ -50,6 +67,10 @@ def handle(cmd):
         if helpchoose == "1":
             print(Net_Help)
             time.sleep(0.5)
+        elif helpchoose == "2":
+            print(Tools_Help)
+        else:
+            print("                                                                 └─> Invalid choice.")
             return True
 
         return True
@@ -72,7 +93,6 @@ def handle(cmd):
     if main_inp.lower() in ("net", "network", "networks", "wifi", "internet", "connect"):
         print("                                                        └─> Booting Netron Networks...")
         time.sleep(0.5)
-        subprocess.run(['clear'], shell=True)
         Network.NetworkStartup()
         return True
 

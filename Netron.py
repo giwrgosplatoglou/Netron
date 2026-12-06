@@ -17,16 +17,6 @@ def Netron():
         if Commands.handle(netron_inp):
             continue
 
-        if netron_inp.lower() == "net":
-            print("                                                        └─> Booting Netron Networks...")
-            time.sleep(0.5)
-            Network.NetworkStartup()
-
-
-        
-
-
-
 if __name__ == "__main__":
     Netron()
 
