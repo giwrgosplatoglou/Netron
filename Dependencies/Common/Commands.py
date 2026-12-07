@@ -1,11 +1,13 @@
 import sys
 import subprocess
 import time
+import shutil
 import Dependencies.Apps.Network as Network
 from Dependencies.Tui.Banners.Banner import Main_Banner_More
 from Dependencies.Gui import Gui as GUI
-from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
+from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg
 from Settings.Settings import Loop_Clear
+
 
 def start_screen():
     print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
@@ -44,7 +46,7 @@ def Handle(cmd):
     
     #-------DNS LOOKUP------------------
     if Main_Inp == ("dns"):
-        subprocess.run('nslookup google.com', shell=True)
+        subprocess.run('dnslookup google.com', shell=True)
         print(Done_Msg2)
         time.sleep(5)
         return True
@@ -56,10 +58,24 @@ def Handle(cmd):
         return True
     
     #--------PASS GEN------------------
-    if Main_Inp == ("passgen"):
-        show_ip = subprocess.run('openssl rand -base64 12', shell=True)
-        print(show_ip.stdout)
-        input(InpReturn)
+    if Main_Inp in ("pass", "passgen"):
+        Gen_Amount_Choice = input(InpMsg + "how much ")
+        Gen_Amount = int(Gen_Amount_Choice)
+        width = shutil.get_terminal_size().columns
+        print(Exec_Msg)
+
+        for _ in range(Gen_Amount):
+            result = subprocess.run(
+                "openssl rand -base64 12",
+                shell=True,
+                capture_output=True,
+                text=True,
+                check=True,
+            )
+            print(" " * 63 + "----------------")
+            print(result.stdout.strip().center(width))
+            print(" " * 63 + "----------------")
+        input(Done_Msg)
         Clear()
         return True
     
@@ -75,6 +91,11 @@ def Handle(cmd):
         Clear()
         print(Main_Banner_More)
         input(InpReturn)
+        return True
+    
+    if Main_Inp in ("back","b"):
+        import Netron
+        Netron.Netron_Handler()
         return True
     
 

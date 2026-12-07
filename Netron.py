@@ -30,7 +30,7 @@ def Cmd_Test():
         print(Done_Msg2)
 
 
-def Netron_Loop():
+def Netron_Handler():
     Cmd_Test()
     while True:
         time.sleep(0.2)
@@ -45,5 +45,5 @@ def Netron_Loop():
             continue
 
 if __name__ == "__main__":
-    Netron_Loop()
+    Netron_Handler()
 
