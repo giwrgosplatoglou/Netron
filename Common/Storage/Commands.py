@@ -6,6 +6,7 @@ from Common.Tui.Banners.Banner import Main_Banner_More
 from Common.Gui import Gui as GUI
 from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
 from Settings.Settings import Loop_Clear
+
 def start_screen():
     print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
 
@@ -26,25 +27,11 @@ def Handle(cmd):
         print(Exiting_Msg1)
         sys.exit(0)
 
-
-    if Main_Inp == ("t"):
-        print("Running Hardcoded Test Command...")
-        from pathlib import Path
-        path = Path("Stored.py")
-        lines = path.read_text().splitlines(keepends=True)
-
-        lines[4] = "TEST"
-        path.write_text("".join(lines))
-
-        
-
-
-
     #---------GUI BOOT----------------    
     if Main_Inp in ("g", "gui"):
         print(Exec_Msg1)
         time.sleep(0.5)
-        subprocess.run(['clear'], shell=True)
+        Clear()
         GUI.open_gui()
         return True
     
@@ -72,6 +59,8 @@ def Handle(cmd):
     if Main_Inp == ("passgen"):
         show_ip = subprocess.run('openssl rand -base64 12', shell=True)
         print(show_ip.stdout)
+        input(InpReturn)
+        Clear()
         return True
     
     #--------NETWORK BOOT------------------
@@ -83,9 +72,9 @@ def Handle(cmd):
 
     #-------MORE BANNER OUTPUT----------------
     if Main_Inp in ("more", "m"):
-        subprocess.run('clear', shell=True)
+        Clear()
         print(Main_Banner_More)
-        input(InpMsg)
+        input(InpReturn)
         return True
     
 
