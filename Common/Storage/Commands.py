@@ -26,9 +26,17 @@ def Handle(cmd):
         print(Exiting_Msg1)
         sys.exit(0)
 
-    if Main_Inp == ("T"):
+
+    if Main_Inp == ("t"):
         print("Running Hardcoded Test Command...")
-        start_screen()
+        from pathlib import Path
+        path = Path("Stored.py")
+        lines = path.read_text().splitlines(keepends=True)
+
+        lines[4] = "TEST"
+        path.write_text("".join(lines))
+
+        
 
 
 
