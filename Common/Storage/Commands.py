@@ -6,6 +6,12 @@ from Common.Tui.Banners.Banner import Main_Banner_More
 from Common.Gui import Gui as GUI
 from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
 
+
+def start_screen():
+    print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
+
+
+
 #---------GLOBAL COMMANDS----------------
 def Handle(cmd):
     """Run a global command (help/exit) and return True if it was handled."""
@@ -17,6 +23,11 @@ def Handle(cmd):
                     "kill now", "stop now", "end now", "close now", "off"):
         print(Exiting_Msg1)
         sys.exit(0)
+
+    if Main_Inp == ("T"):
+        print("Running Hardcoded Test Command...")
+        start_screen()
+
 
 
     #---------GUI BOOT----------------    
@@ -47,9 +58,9 @@ def Handle(cmd):
         return True
     
     #--------PASS GEN------------------
-    if Main_Inp == ("pass"):
-        subprocess.run('openssl rand -base64 12', shell=True)
-        time.sleep(5)
+    if Main_Inp == ("passgen"):
+        show_ip = subprocess.run('openssl rand -base64 12', shell=True)
+        print(show_ip.stdout)
         return True
     
     #--------NETWORK BOOT------------------
