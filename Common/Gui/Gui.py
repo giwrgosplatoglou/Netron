@@ -5,8 +5,8 @@ from Common.Storage.Stored import Exec_Msg1, Exec_Failed_Msg1
 
 
 def start_Netw_boot():
-    from Common.Apps.Network import Network_Boot
-    Network_Boot()
+    from Common.Apps.Network import Net_Loop    
+    Net_Loop()
 
 def open_gui():
     try:

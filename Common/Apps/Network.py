@@ -6,25 +6,7 @@ from Common.Storage.Stored import Connected_Msg2, Connecting_Msg1, Done_Msg2, Ex
 from Common.Tui.Banners import Banner
 
 
-def Net_Test():
-    print (Exec_Msg1)
-    time.sleep(0.2)
-    try:
-     opened = webbrowser.open("http://localhost:8080")
-    except Exception:
-     opened = False
-    if opened:
-     print (Done_Msg2)
-     time.sleep(3)
-     return
-    else:
-        print (Exec_Failed_Msg2)
-        time.sleep(2)
-
-
-
-
-def Netron_Net_Loop():
+def Net_Loop():
     print (Connected_Msg2)
     time.sleep(0.3)
 
@@ -36,10 +18,7 @@ def Netron_Net_Loop():
         print(Banner.Net_Banner)
         Network = input(InpMsg).strip().lower()
 
-        if Network in Commands.BACK_INPUTS:
-            return
-
-        if Commands.handle(Network):
+        if Commands.Handle(Network):
             continue
 
         if Network == "1":
@@ -47,9 +26,4 @@ def Netron_Net_Loop():
 
 
 
-def Network_Boot():
-    Net_Test()
-    print (Connecting_Msg1)
-    time.sleep(0.2)
-    Netron_Net_Loop()
 

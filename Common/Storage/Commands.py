@@ -1,7 +1,7 @@
 import sys
 import subprocess
 import time
-from Common.Apps import Network
+import Common.Apps.Network as Network
 from Common.Tui.Banners.Banner import Main_Banner_More
 from Common.Gui import Gui as GUI
 from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
@@ -64,8 +64,10 @@ def Handle(cmd):
         return True
     
     #--------NETWORK BOOT------------------
-    if Main_Inp in ("net", "network", "networks", "wifi", "internet", "connect"):
-        Network.Network_Boot()
+    if Main_Inp == ("net"):
+        Network.Net_Loop()
+        print("test")
+        time.sleep(5)
         return True
 
     #-------MORE BANNER OUTPUT----------------
