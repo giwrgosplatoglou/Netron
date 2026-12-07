@@ -4,7 +4,7 @@ import time
 from Common.Apps import Network
 from Common.Tui.Banners.Banner import Main_Banner_More
 from Common.Gui import Gui as GUI
-from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
+from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
 
 
 def start_screen():
@@ -41,7 +41,7 @@ def Handle(cmd):
     #-------IP OUTPUT------------------
     if Main_Inp == ("ip"):
         subprocess.run('ip a', shell=True)
-        time.sleep(5)
+        input(InpReturn)
         return True
     
     #-------DNS LOOKUP------------------

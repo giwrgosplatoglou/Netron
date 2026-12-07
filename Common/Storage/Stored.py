@@ -2,7 +2,11 @@ _INDENT = " " * 64
 _TOP = "┌─> "
 _BOTTOM = "└─> "
 
+InpMsgTest = (" " * 60 + "─> Press Enter...")
 InpMsg = (" " * 65 + "─> ")
+InpMsg_Down = (" " * 65 + "┌─> ")
+InpReturn = (" " * 65 + "─> Return... ")
+InpThinking = (" " * 65 + "└─> Thinking...")
 
 Connecting_Msg1 = (_INDENT + _TOP + "Connecting...")
 Connecting_Msg2 = (_INDENT + _BOTTOM + "Connecting...")
