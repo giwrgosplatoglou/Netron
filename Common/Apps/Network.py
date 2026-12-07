@@ -1,9 +1,9 @@
 import webbrowser
 import time
 import subprocess
-import Common.Tui.Banners.NetBanner as NetBanner
 import Common.Storage.Commands as Commands
 from Common.Storage.Stored import Connected_Msg2, Connecting_Msg1, Done_Msg2, Exec_Failed_Msg2, Exec_Msg1, InpMsg
+from Common.Tui.Banners import Banner
 
 
 def Net_Test():
@@ -30,10 +30,10 @@ def Netron_Net_Loop():
 
     while True:
         subprocess.run('clear', shell=True)
-        print(NetBanner.Net_Banner)
+        print(Banner.Net_Banner)
         time.sleep(0.3)
         subprocess.run('clear', shell=True)
-        print(NetBanner.Net_Banner)
+        print(Banner.Net_Banner)
         Network = input(InpMsg).strip().lower()
 
         if Network in Commands.BACK_INPUTS:

@@ -15,7 +15,7 @@ def Netron_Loop():
         print(Banner.Main_Banner)
         Netron_Inp = input(InpMsg)
 
-        if Commands.handle(Netron_Inp):
+        if Commands.Handle(Netron_Inp):
             continue
 
 if __name__ == "__main__":

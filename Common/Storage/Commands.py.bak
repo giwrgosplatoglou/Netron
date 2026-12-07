@@ -1,0 +1,44 @@
+import sys
+import subprocess
+import time
+from Common.Apps import Network
+from Common.Tui.Banners.Banner import Main_Banner, Main_Banner_More
+from Common.Gui import Gui as GUI
+from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1
+
+# Inputs that leave a submenu and return to the main menu.
+BACK_INPUTS = ("back", "b", "return")
+
+def handle(cmd):
+    """Run a global command (help/exit) and return True if it was handled."""
+    Main_Inp = cmd.strip().lower() # MAIN COMMAND INPUTS
+    More_Inp = cmd.strip().lower() # MORE COMMAND INPUTS
+
+
+    if  Main_Inp in ("g", "gui"):
+        print(Exec_Msg1)
+        time.sleep(0.5)
+        subprocess.run(['clear'], shell=True)
+        GUI.open_gui()
+        return True
+    if Main_Inp in ("more", "m"):
+        time.sleep(0.5)
+        print(Main_Banner_More)
+        continue
+    if Main_Inp in ("net", "network", "networks", "wifi", "internet", "connect"):
+        Network.Network_Boot()
+        return True
+    if Main_Inp in ("tools", "tool"):
+        from Common.Apps.Tools import Tools_Loop
+        print(Exec_Msg1)
+        time.sleep(0.5)
+        Tools_Loop()
+        return True
+    if Main_Inp in ("tools -l", "tool -l"):
+        print(Exec_Msg1)
+        time.sleep(0.5)
+        print(Done_Msg2)
+        time.sleep(0.3)
+        return True
+
+    return False
