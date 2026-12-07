@@ -1,12 +1,12 @@
 import subprocess
 import time
 import webbrowser
-import Common.Tui.Banners.Banner as Banner
-import Common.Apps.Network as Network
-import Common.Storage.Commands as Commands
-from Common.Storage.Commands import Clear
-from Common.Storage.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
-from Common.Gui import Gui as GUI
+import Dependencies.Tui.Banners.Banner as Banner
+import Dependencies.Apps.Network as Network
+import Dependencies.Common.Commands as Commands
+from Dependencies.Common.Commands import Clear
+from Dependencies.Common.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
+from Dependencies.Gui import Gui as GUI
 from Settings.Settings import Loop_Clear, Verifications
 
 def Settings_Output():

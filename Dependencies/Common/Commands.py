@@ -1,10 +1,10 @@
 import sys
 import subprocess
 import time
-import Common.Apps.Network as Network
-from Common.Tui.Banners.Banner import Main_Banner_More
-from Common.Gui import Gui as GUI
-from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
+import Dependencies.Apps.Network as Network
+from Dependencies.Tui.Banners.Banner import Main_Banner_More
+from Dependencies.Gui import Gui as GUI
+from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
 from Settings.Settings import Loop_Clear
 
 def start_screen():
