@@ -28,3 +28,6 @@ Done_Msg2 = (_INDENT + _BOTTOM + "Done.")
 
 Exiting_Msg1 = (_INDENT + _TOP + "Exiting Netron...")
 Exiting_Msg2 = (_INDENT + _BOTTOM + "Exiting Netron...")
+
+Verf_Msg1 = (_INDENT + _TOP + "Sure?")
+Verf_Msg2 = (_INDENT + _BOTTOM + "Sure?")

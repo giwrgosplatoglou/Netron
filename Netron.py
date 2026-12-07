@@ -4,9 +4,17 @@ import webbrowser
 import Common.Tui.Banners.Banner as Banner
 import Common.Apps.Network as Network
 import Common.Storage.Commands as Commands
-from Common.Storage.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2
+from Common.Storage.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
 from Common.Gui import Gui as GUI
+from Settings.Settings import Loop_Clear, Verifications
 
+def Settings_Output():
+    if Loop_Clear is True:
+        print("Loop_Clear - True")
+    else:
+        print("Loop_Clear - False")
+    if Verifications is True:
+        print(Verf_Msg1) 
 def Cmd_Test():
     try:
         subprocess.run('clear', shell=True)
@@ -25,7 +33,10 @@ def Netron_Loop():
     Cmd_Test()
     while True:
         time.sleep(0.2)
-        subprocess.run('clear', shell=True)
+        if Loop_Clear is True:
+            subprocess.run('clear',shell=True)
+        else:
+            pass
         print(Banner.Main_Banner)
         Netron_Inp = input(InpMsg)
 

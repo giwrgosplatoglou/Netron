@@ -5,18 +5,20 @@ import Common.Apps.Network as Network
 from Common.Tui.Banners.Banner import Main_Banner_More
 from Common.Gui import Gui as GUI
 from Common.Storage.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn
-
-
+from Settings.Settings import Loop_Clear
 def start_screen():
     print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
 
-
-
+def Clear():
+    if Loop_Clear is True:
+        subprocess.run('clear', shell=True)
+    else:
+        pass
 #---------GLOBAL COMMANDS----------------
 def Handle(cmd):
     """Run a global command (help/exit) and return True if it was handled."""
     Main_Inp = cmd.strip().lower()
-
+    
     if Main_Inp in ("exit", "q", "quit", "close", "stop", "end", "shutdown", "terminate",
                     "abort", "kill", "halt", "poweroff", "power down", "turn off", "shut down",
                     "turn off", "power off", "shutdown now", "halt now", "terminate now", "abort now",
@@ -42,6 +44,7 @@ def Handle(cmd):
     if Main_Inp == ("ip"):
         subprocess.run('ip a', shell=True)
         input(InpReturn)
+        Clear()
         return True
     
     #-------DNS LOOKUP------------------
