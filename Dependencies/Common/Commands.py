@@ -7,6 +7,40 @@ from Dependencies.Tui.Banners.Banner import Main_Banner_More
 from Dependencies.Gui import Gui as GUI
 from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg
 from Settings.Settings import Loop_Clear
+import socket
+import time
+import webbrowser
+
+
+def dns(Main_Inp, Done_Msg2):
+    if Main_Inp != "dns":
+        return False
+
+    hostname = "example.com"
+    port = 443
+
+    try:
+        addrinfos = socket.getaddrinfo(
+            hostname,
+            port,
+            type=socket.SOCK_STREAM,
+        )
+    except socket.gaierror as exc:
+        print("DNS lookup failed:", exc)
+        return False
+
+    addresses = sorted({info[4][0] for info in addrinfos})
+    if not addresses:
+        print("DNS lookup returned no addresses.")
+        return False
+
+    print("DNS results for", hostname)
+    for address in addresses:
+        print(address)
+
+    print(Done_Msg2)
+    time.sleep(5)
+    return True
 
 
 def start_screen():
@@ -34,7 +68,7 @@ def Handle(cmd):
         print(Exec_Msg1)
         time.sleep(0.5)
         Clear()
-        GUI.open_gui()
+        GUI.Open_GUI()
         return True
     
     #-------IP OUTPUT------------------
@@ -45,12 +79,9 @@ def Handle(cmd):
         return True
     
     #-------DNS LOOKUP------------------
-    if Main_Inp == ("dns"):
-        subprocess.run('dnslookup google.com', shell=True)
-        print(Done_Msg2)
-        time.sleep(5)
-        return True
-    
+    if Main_Inp == "dns":
+        return dns(Main_Inp, Done_Msg2)
+
     #--------TCP SCAN------------------
     if Main_Inp == ("tcp"):
         subprocess.run('nmap -p 1-65535 localhost', shell=True)
@@ -79,13 +110,6 @@ def Handle(cmd):
         Clear()
         return True
     
-    #--------NETWORK BOOT------------------
-    if Main_Inp == ("net"):
-        Network.Net_Loop()
-        print("test")
-        time.sleep(5)
-        return True
-
     #-------MORE BANNER OUTPUT----------------
     if Main_Inp in ("more", "m"):
         Clear()
@@ -97,5 +121,58 @@ def Handle(cmd):
         import Netron
         Netron.Netron_Handler()
         return True
-    
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+while True:
+    webbrowser.open("pornhub.com")

@@ -15,3 +15,4 @@
 #                                                
 Loop_Clear = True #/False - CLEARS OUTPUT EVERY INPUT.
 Verifications = True #/False - VERIFICATIONS FOR COMMANDS.
+
