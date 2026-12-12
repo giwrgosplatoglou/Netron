@@ -2,7 +2,7 @@ import sys
 import subprocess
 import time
 import shutil
-from Dependencies.Tui.Banners.Banner import Main_Banner_More
+from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps
 from Dependencies.Gui import Gui as GUI
 from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg
 from Settings.Settings import Loop_Clear
@@ -10,35 +10,18 @@ import socket
 import time
 import webbrowser
 from Dependencies.Apps import Dns_Lookup as Dns_Lookup
+from Dependencies.Apps import IP_Show as IP_Show
+from Dependencies.Common.Stored import Clear
 
-def IP_Show():
-    subprocess.run('ip a', shell=True)
-    input(InpReturn)
-    Clear()
-    return True
-
-def start_screen():
-    print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
-
-def Clear():
-    if Loop_Clear is True:
-        subprocess.run('clear', shell=True)
-    else:
-        pass
 #---------GLOBAL COMMANDS----------------
-def Handle(cmd):
-    """Run a global command (help/exit) and return True if it was handled."""
+def Handle_Cmd(cmd):
     Main_Inp = cmd.strip().lower()
-    
-    if Main_Inp in ("exit", "q", "quit", "close", "stop", "end", "shutdown", "terminate",
-                    "abort", "kill", "halt", "poweroff", "power down", "turn off", "shut down",
-                    "turn off", "power off", "shutdown now", "halt now", "terminate now", "abort now",
-                    "kill now", "stop now", "end now", "close now", "off"):
+    if Main_Inp == ("exit"):
         print(Exiting_Msg1)
         sys.exit(0)
 
     #---------GUI BOOT----------------    
-    if Main_Inp in ("g", "gui"):
+    if Main_Inp in ("gui"):
         print(Exec_Msg1)
         time.sleep(0.5)
         Clear()
@@ -50,11 +33,12 @@ def Handle(cmd):
     
     
     if Main_Inp == ("ip"):
-        IP_Show()
+        IP_Show.IP_Show()
+        return True
 
     #-------DNS LOOKUP------------------
-    if Main_Inp == "dns":
-        Dns_Lookup.Dns_Main
+    if Main_Inp == ("dns"):
+        Dns_Lookup.Dns_Main(Main_Inp, Done_Msg2)
         return True
 
     #--------TCP SCAN------------------
@@ -85,14 +69,26 @@ def Handle(cmd):
         Clear()
         return True
     
-    #-------MORE BANNER OUTPUT----------------
-    if Main_Inp in ("more", "m"):
+    #-------ATK BANNER OUTPUT----------------
+    if Main_Inp in ("atk", "attacks","attack"):
         Clear()
-        print(Main_Banner_More)
+        print(Main_Banner_Atk)
         input(InpReturn)
         return True
     
-    if Main_Inp in ("back","b"):
+    if Main_Inp in ("scripts", "script"):
+        Clear()
+        print(Main_Banner_Atk)
+        input(InpReturn)
+        return True
+    
+    if Main_Inp in ("apps", "app"):
+        Clear()
+        print(Main_Banner_Apps)
+        input(InpReturn)
+        return True
+    
+    if Main_Inp in ("back"):
         import Netron
         Netron.Netron_Handler()
         return True

@@ -1,3 +1,16 @@
+import subprocess
+from Settings.Settings import Loop_Clear
+
+
+def Start_Screen():
+    print("\033]11;#000000\033\\\033[2J\033[H", end="", flush=True)
+
+def Clear():
+    if Loop_Clear is True:
+        subprocess.run('clear', shell=True)
+    else:
+        pass
+
 _INDENT = " " * 64
 _TOP = "┌─> "
 _BOTTOM = "└─> "

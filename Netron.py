@@ -22,7 +22,7 @@ def Cmd_Test():
         Netron_Inp_Test = input(InpMsgTest)
         print(Exec_Msg1)
         time.sleep(0.2)
-        Commands.Handle(Netron_Inp_Test)
+        Commands.Handle_Cmd(Netron_Inp_Test)
     except Exception:
         print(Exec_Failed_Msg2)
     else:
@@ -42,7 +42,7 @@ def Netron_Handler():
         print(Banner.Main_Banner)
         Netron_Inp = input(InpMsg)
 
-        if Commands.Handle(Netron_Inp):
+        if Commands.Handle_Cmd(Netron_Inp):
             continue
 
 if __name__ == "__main__":
