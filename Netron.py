@@ -7,7 +7,7 @@ from Dependencies.Common.Commands import Clear
 from Dependencies.Common.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
 from Dependencies.Gui import Gui as GUI
 from Settings.Settings import Loop_Clear, Verifications
-
+from Dependencies.Tui.Intros import Eye
 def Settings_Output():
     if Loop_Clear is True:
         print("Loop_Clear - True")
@@ -30,6 +30,8 @@ def Cmd_Test():
 
 
 def Netron_Handler():
+    Eye.play_eye_intro()
+
     Cmd_Test()
     while True:
         time.sleep(0.2)
