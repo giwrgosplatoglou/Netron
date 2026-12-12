@@ -18,8 +18,6 @@ Main_Banner = f"""{BWhite}
                                                     ┏┳━━━━━━━━━┳┳━━━━┻━━━━━━━━━━━━━━━━━┳┓
                                                     ┃┃ -Net -  ┃┃ Open Networks Menu - ┃┃
                                                     ┃┃ -pass - ┃┃ Generate Password -  ┃┃
-                                                    ┃┃ - IP -  ┃┃ Output IP -          ┃┃
-                                                    ┃┃ -....-  ┃┃ .......... -         ┃┃
                                                     ┃┃ -More-  ┃┃ List More Commands - ┃┃
                                                     ┃┃ -Quit-  ┃┃ Quit Netron -        ┃┃
                                                     ┗┻━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━━━┻┛
