@@ -22,7 +22,6 @@ Main_Banner = f"""{BWhite}
                                                   ┃┃ -Gui-    ┃┃ -Open Netron Gui App-   ┃┃
                                                   ┃┃ -Info-   ┃┃ -App Info-              ┃┃
                                                   ┣╋━━━━━━━━━━╋╋━━━━━━━━━━━━━━━━━━━━━━━━━╋┫
-                                                  ┃┃ - Back - ┃┃ - Main Menu -           ┃┃
                                                   ┃┃ - Exit - ┃┃ - Exit Netron -         ┃┃
                                                   ┗┻━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━━━━━━┻┛
 {Reset}"""
@@ -53,8 +52,7 @@ Main_Banner_Atk = f"""{BWhite}
                                      ┃┃ - .... - ┃┃  .......... -      ┃┃  - .... -  ┃┃ Status: ------- ┃┃ 
                                      ┃┃ - .... - ┃┃  .......... -      ┃┃  - .... -  ┃┃ Status: ------- ┃┃ 
                                      ┣╋━━━━━━━━━━╋╋━━━━━━━━━━━━━━━━━━━━╋╋━━━━━━━━━━━━╋╋━━━━━━━━━━━━━━━━━╋┫
-                                     ┃┃ - Back - ┃┃ - Main Menu -      ┃┃  - V1.0 -  ┃┃ Status: Working ┃┃ 
-                                     ┃┃ - Exit - ┃┃ - Exit Netron -    ┃┃  - V1.0 -  ┃┃ Status: Working ┃┃ 
+                                     ┃┃ - Exit - ┃┃ - Exit Netron -    ┃┃  --------  ┃┃ --------------- ┃┃ 
                                      ┗┻━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━┻┻━━━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━┻┛
 {Reset}"""
 Main_Banner_Apps = f"""{BWhite}
@@ -75,7 +73,6 @@ Main_Banner_Apps = f"""{BWhite}
                                                  ┃┃ -Terminal-┃┃ -Start Terminal Session- ┃┃
                                                  ┃┃ -....-    ┃┃ -Custom Apps-            ┃┃
                                                  ┣╋━━━━━━━━━━━╋╋━━━━━━━━━━━━━━━━━━━━━━━━━━╋┫
-                                                 ┃┃ - Back -  ┃┃ - Main Menu -            ┃┃
                                                  ┃┃ - Exit -  ┃┃ - Exit Netron -          ┃┃
                                                  ┗┻━━━━━━━━━━━┻┻━━━━━━━━━━━━━━━━━━━━━━━━━━┻┛
 {Reset}"""

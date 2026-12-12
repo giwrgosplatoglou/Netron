@@ -5,9 +5,10 @@ import Dependencies.Tui.Banners.Banner as Banner
 from Dependencies.Common import Commands as Commands
 from Dependencies.Common.Commands import Clear
 from Dependencies.Common.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
-from Dependencies.Gui import Gui as GUI
 from Settings.Settings import Loop_Clear, Verifications
 from Dependencies.Tui.Intros import Eye
+
+
 def Settings_Output():
     if Loop_Clear is True:
         print("Loop_Clear - True")

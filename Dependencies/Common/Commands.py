@@ -6,7 +6,6 @@ from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps
 from Dependencies.Gui import Gui as GUI
 from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg
 from Settings.Settings import Loop_Clear
-import socket
 import time
 import webbrowser
 from Dependencies.Apps import Dns_Lookup as Dns_Lookup
@@ -21,17 +20,14 @@ def Handle_Cmd(cmd):
         sys.exit(0)
 
     #---------GUI BOOT----------------    
-    if Main_Inp in ("gui"):
+    if Main_Inp == "gui":
         print(Exec_Msg1)
         time.sleep(0.5)
         Clear()
         GUI.Open_GUI()
         return True
     
-    #-------IP OUTPUT------------------
-
-    
-    
+    #-------IP OUTPUT------------------   
     if Main_Inp == ("ip"):
         IP_Show.IP_Show()
         return True
@@ -88,7 +84,7 @@ def Handle_Cmd(cmd):
         input(InpReturn)
         return True
     
-    if Main_Inp in ("back"):
+    if Main_Inp == "back":
         import Netron
         Netron.Netron_Handler()
         return True
