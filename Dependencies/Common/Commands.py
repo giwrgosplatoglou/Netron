@@ -2,14 +2,14 @@ import sys
 import subprocess
 import time
 import shutil
-from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps
+from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info
 from Dependencies.Gui import Gui as GUI
-from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1, Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg
+from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1,Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg,Exec_Failed_Msg2
 from Settings.Settings import Loop_Clear
 import time
 import webbrowser
-from Dependencies.Apps import Dns_Lookup as Dns_Lookup
-from Dependencies.Apps import IP_Show as IP_Show
+from Dependencies.Scripts import Dns_Lookup as Dns_Lookup
+from Dependencies.Scripts import IP_Show as IP_Show
 from Dependencies.Common.Stored import Clear
 
 #---------GLOBAL COMMANDS----------------
@@ -83,6 +83,30 @@ def Handle_Cmd(cmd):
         print(Main_Banner_Apps)
         input(InpReturn)
         return True
+    
+    if Main_Inp in ("term","terminal"):
+        subprocess.run("nohup ghostty",shell=True)
+
+    if Main_Inp in ("tor","browser"):
+        try:
+           print(Exec_Msg1)
+           time.sleep(0.5)
+           subprocess.run("nohup torbrowser-launcher",shell=True)
+        except Exception:
+            print(Exec_Failed_Msg2)
+            return True
+        else:
+            print(Done_Msg2)
+            return True
+
+    if Main_Inp == "info":
+        Clear()
+        print(Main_Banner_Info)
+        input(InpReturn)
+        return True
+    
+    
+
     
     if Main_Inp == "back":
         import Netron

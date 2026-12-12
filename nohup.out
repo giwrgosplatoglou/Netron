@@ -1,0 +1,149 @@
+info: ghostty version=1.4.0+omarchy.2
+info: ghostty build optimize=fast
+info: runtime=.gtk
+info: font_backend=.fontconfig_freetype
+info: dependency harfbuzz=15.2.0
+info: dependency fontconfig=21804
+info: renderer=renderer.generic.Renderer(renderer.OpenGL)
+info: libxev default backend=io_uring
+info(os_locale): setlocale from env result=en_US.UTF-8
+info(gtk): GTK version build=4.24.1 runtime=4.24.2
+info(gtk): libadwaita version build=1.10.0 runtime=1.10.0
+info: reading configuration file path=/home/gogos/.config/ghostty/config
+info: reading configuration file path=/home/gogos/.local/state/omarchy/current/theme/ghostty.conf
+info(config): default shell source=env value=/bin/bash
+warning(gtk_ghostty_application): setting GDK_DEBUG=
+warning(gtk_ghostty_application): setting GDK_DISABLE=vulkan
+info(gtk_ghostty_application): libxev manual backend=epoll
+info(gtk_ghostty_surface): surface content scale: x=1 y=1 dpi=96x96 font_size=9
+info(font_shared_grid_set): font regular: JetBrainsMono NF Regular
+info(font_shared_grid_set): font bold: JetBrainsMono NF Bold
+info(font_shared_grid_set): font italic: JetBrainsMono NF Italic
+info(font_shared_grid_set): font bold_italic: JetBrainsMono NF Bold Italic
+info(opengl): EGL vendor=NVIDIA
+info(opengl): EGL extensions=EGL_ANDROID_native_fence_sync EGL_EXT_buffer_age EGL_EXT_client_sync EGL_EXT_create_context_robustness EGL_EXT_image_dma_buf_import EGL_EXT_image_dma_buf_import_modifiers EGL_MESA_image_dma_buf_export EGL_EXT_output_base EGL_EXT_output_drm EGL_EXT_protected_content EGL_EXT_stream_consumer_egloutput EGL_EXT_stream_acquire_mode EGL_EXT_sync_reuse EGL_IMG_context_priority EGL_KHR_config_attribs EGL_KHR_create_context_no_error EGL_KHR_context_flush_control EGL_KHR_create_context EGL_KHR_fence_sync EGL_KHR_get_all_proc_addresses EGL_KHR_partial_update EGL_KHR_swap_buffers_with_damage EGL_KHR_no_config_context EGL_KHR_gl_colorspace EGL_KHR_gl_renderbuffer_image EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_3D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_image EGL_KHR_image_base EGL_KHR_reusable_sync EGL_KHR_stream EGL_KHR_stream_attrib EGL_KHR_stream_consumer_gltexture EGL_KHR_stream_cross_process_fd EGL_KHR_stream_fifo EGL_KHR_stream_producer_eglsurface EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_NV_nvrm_fence_sync EGL_NV_quadruple_buffer EGL_NV_stream_consumer_eglimage EGL_NV_stream_cross_display EGL_NV_stream_cross_object EGL_NV_stream_cross_process EGL_NV_stream_cross_system EGL_NV_stream_dma EGL_NV_stream_flush EGL_NV_stream_metadata EGL_NV_stream_remote EGL_NV_stream_reset EGL_NV_stream_socket EGL_NV_stream_socket_inet EGL_NV_stream_socket_unix EGL_NV_stream_sync EGL_NV_stream_fifo_next EGL_NV_stream_fifo_synchronous EGL_NV_stream_consumer_gltexture_yuv EGL_NV_stream_attrib EGL_NV_stream_origin EGL_NV_system_time EGL_NV_output_drm_flip_event EGL_NV_triple_buffer EGL_NV_robustness_video_memory_purge EGL_WL_bind_wayland_display EGL_WL_wayland_eglstream EGL_EXT_present_opaque
+info(io_exec): found Ghostty resources dir: /usr/share/ghostty
+info(io_exec): shell integration automatically injected shell=.bash
+info(io_exec): started subcommand path=/bin/sh pid=138604
+info(opengl): loaded OpenGL 4.3
+info(io_exec): pty fd closed, read thread exiting
+info(surface): surface closed id=a96bc2b579b944df
+Dec 12 18:36:04.453 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 4.1.1, Zlib 1.4, Liblzma 5.8.4, Libzstd 1.6.0 and Glibc 2.44 as libc.
+Dec 12 18:36:04.453 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Dec 12 18:36:04.453 [notice] Read configuration file "/etc/tor/torrc".
+Dec 12 18:36:04.456 [notice] Opening Socks listener on 127.0.0.1:9050
+Dec 12 18:36:04.456 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:04.456 [warn] Error setting groups to gid 43: "Operation not permitted".
+Dec 12 18:36:04.456 [warn] If you set the "User" option, you must start Tor as root.
+Dec 12 18:36:04.456 [notice] Closing partially-constructed Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:04.456 [warn] Failed to parse/validate config: Problem with User value. See logs for details.
+Dec 12 18:36:04.456 [err] Reading config failed--see warnings above.
+Dec 12 18:36:06.509 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 4.1.1, Zlib 1.4, Liblzma 5.8.4, Libzstd 1.6.0 and Glibc 2.44 as libc.
+Dec 12 18:36:06.509 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Dec 12 18:36:06.509 [notice] Read configuration file "/etc/tor/torrc".
+Dec 12 18:36:06.512 [notice] Opening Socks listener on 127.0.0.1:9050
+Dec 12 18:36:06.512 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:06.512 [warn] Error setting groups to gid 43: "Operation not permitted".
+Dec 12 18:36:06.512 [warn] If you set the "User" option, you must start Tor as root.
+Dec 12 18:36:06.512 [notice] Closing partially-constructed Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:06.512 [warn] Failed to parse/validate config: Problem with User value. See logs for details.
+Dec 12 18:36:06.512 [err] Reading config failed--see warnings above.
+Dec 12 18:36:08.220 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 4.1.1, Zlib 1.4, Liblzma 5.8.4, Libzstd 1.6.0 and Glibc 2.44 as libc.
+Dec 12 18:36:08.221 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Dec 12 18:36:08.221 [notice] Read configuration file "/etc/tor/torrc".
+Dec 12 18:36:08.223 [notice] Opening Socks listener on 127.0.0.1:9050
+Dec 12 18:36:08.223 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:08.223 [warn] Error setting groups to gid 43: "Operation not permitted".
+Dec 12 18:36:08.223 [warn] If you set the "User" option, you must start Tor as root.
+Dec 12 18:36:08.223 [notice] Closing partially-constructed Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:08.223 [warn] Failed to parse/validate config: Problem with User value. See logs for details.
+Dec 12 18:36:08.223 [err] Reading config failed--see warnings above.
+Dec 12 18:36:49.288 [notice] Tor 0.4.9.17 running on Linux with Libevent 2.1.13-stable, OpenSSL 4.1.1, Zlib 1.4, Liblzma 5.8.4, Libzstd 1.6.0 and Glibc 2.44 as libc.
+Dec 12 18:36:49.288 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+Dec 12 18:36:49.288 [notice] Read configuration file "/etc/tor/torrc".
+Dec 12 18:36:49.290 [notice] Opening Socks listener on 127.0.0.1:9050
+Dec 12 18:36:49.291 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:49.291 [warn] Error setting groups to gid 43: "Operation not permitted".
+Dec 12 18:36:49.291 [warn] If you set the "User" option, you must start Tor as root.
+Dec 12 18:36:49.291 [notice] Closing partially-constructed Socks listener connection (ready) on 127.0.0.1:9050
+Dec 12 18:36:49.291 [warn] Failed to parse/validate config: Problem with User value. See logs for details.
+Dec 12 18:36:49.291 [err] Reading config failed--see warnings above.
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+info: ghostty version=1.4.0+omarchy.2
+info: ghostty build optimize=fast
+info: runtime=.gtk
+info: font_backend=.fontconfig_freetype
+info: dependency harfbuzz=15.2.0
+info: dependency fontconfig=21804
+info: renderer=renderer.generic.Renderer(renderer.OpenGL)
+info: libxev default backend=io_uring
+info(os_locale): setlocale from env result=en_US.UTF-8
+info(gtk): GTK version build=4.24.1 runtime=4.24.2
+info(gtk): libadwaita version build=1.10.0 runtime=1.10.0
+info: reading configuration file path=/home/gogos/.config/ghostty/config
+info: reading configuration file path=/home/gogos/.local/state/omarchy/current/theme/ghostty.conf
+info(config): default shell source=env value=/bin/bash
+warning(gtk_ghostty_application): setting GDK_DEBUG=
+warning(gtk_ghostty_application): setting GDK_DISABLE=vulkan
+info(gtk_ghostty_application): libxev manual backend=epoll
+info(gtk_ghostty_surface): surface content scale: x=1 y=1 dpi=96x96 font_size=9
+info(font_shared_grid_set): font regular: JetBrainsMono NF Regular
+info(font_shared_grid_set): font bold: JetBrainsMono NF Bold
+info(font_shared_grid_set): font italic: JetBrainsMono NF Italic
+info(font_shared_grid_set): font bold_italic: JetBrainsMono NF Bold Italic
+info(opengl): EGL vendor=NVIDIA
+info(opengl): EGL extensions=EGL_ANDROID_native_fence_sync EGL_EXT_buffer_age EGL_EXT_client_sync EGL_EXT_create_context_robustness EGL_EXT_image_dma_buf_import EGL_EXT_image_dma_buf_import_modifiers EGL_MESA_image_dma_buf_export EGL_EXT_output_base EGL_EXT_output_drm EGL_EXT_protected_content EGL_EXT_stream_consumer_egloutput EGL_EXT_stream_acquire_mode EGL_EXT_sync_reuse EGL_IMG_context_priority EGL_KHR_config_attribs EGL_KHR_create_context_no_error EGL_KHR_context_flush_control EGL_KHR_create_context EGL_KHR_fence_sync EGL_KHR_get_all_proc_addresses EGL_KHR_partial_update EGL_KHR_swap_buffers_with_damage EGL_KHR_no_config_context EGL_KHR_gl_colorspace EGL_KHR_gl_renderbuffer_image EGL_KHR_gl_texture_2D_image EGL_KHR_gl_texture_3D_image EGL_KHR_gl_texture_cubemap_image EGL_KHR_image EGL_KHR_image_base EGL_KHR_reusable_sync EGL_KHR_stream EGL_KHR_stream_attrib EGL_KHR_stream_consumer_gltexture EGL_KHR_stream_cross_process_fd EGL_KHR_stream_fifo EGL_KHR_stream_producer_eglsurface EGL_KHR_surfaceless_context EGL_KHR_wait_sync EGL_NV_nvrm_fence_sync EGL_NV_quadruple_buffer EGL_NV_stream_consumer_eglimage EGL_NV_stream_cross_display EGL_NV_stream_cross_object EGL_NV_stream_cross_process EGL_NV_stream_cross_system EGL_NV_stream_dma EGL_NV_stream_flush EGL_NV_stream_metadata EGL_NV_stream_remote EGL_NV_stream_reset EGL_NV_stream_socket EGL_NV_stream_socket_inet EGL_NV_stream_socket_unix EGL_NV_stream_sync EGL_NV_stream_fifo_next EGL_NV_stream_fifo_synchronous EGL_NV_stream_consumer_gltexture_yuv EGL_NV_stream_attrib EGL_NV_stream_origin EGL_NV_system_time EGL_NV_output_drm_flip_event EGL_NV_triple_buffer EGL_NV_robustness_video_memory_purge EGL_WL_bind_wayland_display EGL_WL_wayland_eglstream EGL_EXT_present_opaque
+info(io_exec): found Ghostty resources dir: /usr/share/ghostty
+info(io_exec): shell integration automatically injected shell=.bash
+info(io_exec): started subcommand path=/bin/sh pid=151095
+info(opengl): loaded OpenGL 4.3
+info(io_exec): pty fd closed, read thread exiting
+info(surface): surface closed id=254332e0bd260ff0
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop

@@ -16,24 +16,9 @@ def Settings_Output():
         print("Loop_Clear - False")
     if Verifications is True:
         print(Verf_Msg1) 
-def Cmd_Test():
-    try:
-        Clear()
-        print(Banner.Main_Banner)
-        Netron_Inp_Test = input(InpMsgTest)
-        print(Exec_Msg1)
-        time.sleep(0.2)
-        Commands.Handle_Cmd(Netron_Inp_Test)
-    except Exception:
-        print(Exec_Failed_Msg2)
-    else:
-        print(Done_Msg2)
-
 
 def Netron_Handler():
     Eye.play_eye_intro()
-
-    Cmd_Test()
     while True:
         time.sleep(0.2)
         if Loop_Clear is True:
