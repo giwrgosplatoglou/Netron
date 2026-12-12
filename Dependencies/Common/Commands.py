@@ -4,19 +4,20 @@ import time
 import shutil
 from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info
 from Dependencies.Gui import Gui as GUI
-from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1,Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg,Exec_Failed_Msg2
-from Settings.Settings import Loop_Clear
+from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1,Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg,Exec_Failed_Msg2,Exiting_Msg
 import time
-import webbrowser
 from Dependencies.Scripts import Dns_Lookup as Dns_Lookup
 from Dependencies.Scripts import IP_Show as IP_Show
-from Dependencies.Common.Stored import Clear
+from Dependencies.Common.Stored import Clear,Verf_Output
 
 #---------GLOBAL COMMANDS----------------
 def Handle_Cmd(cmd):
     Main_Inp = cmd.strip().lower()
+
+    #----------Exit ----------------------
     if Main_Inp == ("exit"):
-        print(Exiting_Msg1)
+        print(Exiting_Msg)
+        Verf_Output()
         sys.exit(0)
 
     #---------GUI BOOT----------------    
@@ -71,22 +72,26 @@ def Handle_Cmd(cmd):
         print(Main_Banner_Atk)
         input(InpReturn)
         return True
-    
+        
+    #---------Scripts-----------------------
     if Main_Inp in ("scripts", "script"):
         Clear()
         print(Main_Banner_Atk)
         input(InpReturn)
         return True
     
+    #---------Apps---------------------------
     if Main_Inp in ("apps", "app"):
         Clear()
         print(Main_Banner_Apps)
         input(InpReturn)
         return True
     
+    #-------Terminal---------------------------
     if Main_Inp in ("term","terminal"):
         subprocess.run("nohup ghostty",shell=True)
 
+    #----------Tor-----------------------------
     if Main_Inp in ("tor","browser"):
         try:
            print(Exec_Msg1)
@@ -98,16 +103,15 @@ def Handle_Cmd(cmd):
         else:
             print(Done_Msg2)
             return True
-
+        
+    #---------Info-------------------
     if Main_Inp == "info":
         Clear()
         print(Main_Banner_Info)
         input(InpReturn)
         return True
     
-    
-
-    
+    #---------Back-----------
     if Main_Inp == "back":
         import Netron
         Netron.Netron_Handler()

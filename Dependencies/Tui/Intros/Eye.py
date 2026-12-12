@@ -15,14 +15,6 @@ CURSOR_HOME = "\033[H"
 RESET = "\033[0m"
 
 
-def clear_screen() -> None:
-    os.system("cls" if os.name == "nt" else "clear")
-
-
-def enable_windows_ansi() -> None:
-    if os.name == "nt":
-        os.system("")
-
 
 def render_eye_frame(
     width: int,
@@ -101,9 +93,7 @@ def render_eye_frame(
     return "\n".join(lines)
 
 
-def play_eye_intro(duration: float = 3.0) -> None:
-    enable_windows_ansi()
-    clear_screen()
+def play_eye_intro(duration: float = 2) -> None:
     sys.stdout.write(HIDE_CURSOR)
     sys.stdout.flush()
 
@@ -153,40 +143,6 @@ def play_eye_intro(duration: float = 3.0) -> None:
         sys.stdout.flush()
 
 
-def multitool_menu() -> None:
-    while True:
-        clear_screen()
-        term_cols, term_rows = shutil.get_terminal_size(fallback=(80, 24))
-        menu_lines = [
-            "=== MULTITOOL ===",
-            "No tools added yet.",
-            "",
-            "[0] Exit",
-            "-" * 24,
-        ]
-
-        pad_top = max(0, (term_rows - len(menu_lines) - 2) // 2)
-        print("\n" * pad_top, end="")
-
-        for i, line in enumerate(menu_lines):
-            pad_left = " " * max(0, (term_cols - len(line)) // 2)
-            if i == 0:
-                print(f"{pad_left}\033[38;2;220;40;40m{line}\033[0m")
-            else:
-                print(f"{pad_left}{line}")
-
-        prompt = "Select an option: "
-        prompt_pad = " " * max(0, (term_cols - 24) // 2)
-        choice = input(f"\n{prompt_pad}{prompt}").strip()
-
-        if choice == "0":
-            clear_screen()
-            break
-        else:
-            msg = "No tools configured yet."
-            msg_pad = " " * max(0, (term_cols - len(msg)) // 2)
-            print(f"{msg_pad}{msg}")
-            time.sleep(1.0)
 
 
 if __name__ == "__main__":

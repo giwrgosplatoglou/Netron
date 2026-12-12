@@ -1,5 +1,6 @@
 import subprocess
-from Settings.Settings import Loop_Clear
+import time
+from Settings.Settings import Loop_Clear,Verifications,Password,Pass
 
 
 def Start_Screen():
@@ -10,6 +11,12 @@ def Clear():
         subprocess.run('clear', shell=True)
     else:
         pass
+
+def Verf_Output():
+    if Verifications is True:
+        input = (Verf_Msg)
+
+
 
 _INDENT = " " * 64
 _TOP = "┌─> "
@@ -49,6 +56,6 @@ Exiting_Msg = (_INDENT + "Exiting Netron...")
 Exiting_Msg1 = (_INDENT + _TOP + "Exiting Netron...")
 Exiting_Msg2 = (_INDENT + _BOTTOM + "Exiting Netron...")
 
-Verf_Msg = (_INDENT + "Sure?")
-Verf_Msg1 = (_INDENT + _TOP + "Sure?")
-Verf_Msg2 = (_INDENT + _BOTTOM + "Sure?")
+Verf_Msg = (_INDENT + "Are You Sure?")
+Verf_Msg1 = (_INDENT + _TOP + "Are You Sure?")
+Verf_Msg2 = (_INDENT + _BOTTOM + "Are You Sure?")
