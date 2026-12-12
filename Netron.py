@@ -2,8 +2,7 @@ import subprocess
 import time
 import webbrowser
 import Dependencies.Tui.Banners.Banner as Banner
-import Dependencies.Apps.Network as Network
-import Dependencies.Common.Commands as Commands
+from Dependencies.Common import Commands as Commands
 from Dependencies.Common.Commands import Clear
 from Dependencies.Common.Stored import InpMsg, InpThinking, InpMsgTest, Exec_Failed_Msg2, Exec_Msg1, Done_Msg2, Verf_Msg2,Verf_Msg1  
 from Dependencies.Gui import Gui as GUI

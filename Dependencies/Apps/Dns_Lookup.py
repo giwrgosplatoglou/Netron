@@ -3,10 +3,7 @@ import time
 import webbrowser
 
 
-def dns(Main_Inp, Done_Msg2):
-    if Main_Inp != "dns":
-        return False
-
+def Dns_Main(Main_Inp, Done_Msg2):
     hostname = "Netron.com"
     port = 443
 

@@ -1,39 +1,50 @@
 import tkinter as tk
 from tkinter import messagebox
-from Dependencies.Common.Stored import Exec_Msg1, Exec_Failed_Msg1
-
-
-def Start_Net_Boot():
-    from Dependencies.Apps.Network import Net_Loop    
-    Net_Loop()
-
+from Dependencies.Common.Stored import Exec_Msg1,Exec_Msg, Exec_Failed_Msg1
 def Open_GUI():
     try:
         print(Exec_Msg1)
         root = tk.Tk()
-        canvas = tk.Canvas(root, bg="black")
-        root.title("Netron GUI")
+        root.title("IP_Show")
         root.geometry("1000x600")
+        root.configure(bg="black")
+        canvas = tk.Canvas(root, bg="black", highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
+
         canvas.create_line(
-            1000, 600,
-            900, 300,
-            fill="grey",
+            100, 900,
+            100, 100,   
+            fill="red",
+            width=3
+        )
+        canvas.create_line(
+            100, 100,
+            900, 100,   
+            fill="red",
+            width=3
+        )
+        canvas.create_line(
+            500, 500,
+            500, 500,   
+            fill="red",
             width=3
         )
 
-    boot_btn = tk.Button(
-        root,
-        text="",
-        command=Start_Net_Boot,
-        font=("DejaVu Sans", 14, "bold"),
-        bg="#00eaff",
-        fg="black",
-        padx=20,
-        pady=10
-    )
-    boot_btn.pack(pady=50)
+
+
+        boot_btn = tk.Button(
+            root,
+            text="Start Network Boot",
+            command=Commands,
+            font=("DejaVu Sans", 14, "bold"),
+            bg="red",
+            fg="black",
+            padx=20,
+            pady=10
+        )
+        boot_btn.pack(pady=50)
+
+        root.mainloop()
     
-    root.mainloop()
-
-
-
+    except Exception as e:
+        print(f"GUI Error: {e}")
