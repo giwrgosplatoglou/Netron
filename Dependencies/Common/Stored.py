@@ -1,6 +1,7 @@
 import subprocess
 import time
-from Settings.Settings import Loop_Clear,Verifications,Password,Pass
+from Settings.Settings import Loop_Clear,Verifications,Password,Netron_User_Password
+from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info,Main_Banner
 
 
 def Start_Screen():
@@ -14,11 +15,29 @@ def Clear():
 
 def Verf_Output():
     if Verifications is True:
-        input = (Verf_Msg)
+        Verf_Inp = input(Verf_Msg + """
+                                                                 Y/N """ + "─> ")
+        if Verf_Inp.lower() == "y":
+            pass
+        else:
+            print("FALSE")
+
+    else:
+        pass
+
+def Pass_Handler():
+    if Password is True:
+     Pass_Verification = input(" " * 55 + "Password? ─> ")
+     if Pass_Verification == (Netron_User_Password):
+        pass
+    else:
+        print(Invalid_Msg)
+        
 
 
 
-_INDENT = " " * 64
+
+_INDENT = " " * 65
 _TOP = "┌─> "
 _BOTTOM = "└─> "
 
@@ -27,6 +46,8 @@ InpMsg = (" " * 65 + "─> ")
 InpMsg_Down = (" " * 65 + "┌─> ")
 InpReturn = (" " * 65 + "─> Return... ")
 InpThinking = (" " * 65 + "└─> Thinking...")
+InpThinking = (" " * 65 + "┌─> Thinking...")
+
 
 Connecting_Msg = (_INDENT + "Connecting...")
 Connecting_Msg1 = (_INDENT + _TOP + "Connecting...")

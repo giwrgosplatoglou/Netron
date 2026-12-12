@@ -11,7 +11,8 @@
 #
 #
 Loop_Clear = True#/False - CLEARS OUTPUT EVERY INPUT.
-Verifications = False#/True - VERIFICATIONS FOR COMMANDS.
-Password = False#/True - INSERT PASSWORD FOR COMMANDS.
+Verifications = True#/True - VERIFICATIONS FOR COMMANDS.
+Password = True#/True - INSERT PASSWORD FOR COMMANDS.
 
-Pass = ("") # USER PASSWORD
+
+Netron_User_Password = ("netron") # USER PASSWORD

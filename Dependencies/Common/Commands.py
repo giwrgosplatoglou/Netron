@@ -2,19 +2,19 @@ import sys
 import subprocess
 import time
 import shutil
-from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info
+from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info,Main_Banner
 from Dependencies.Gui import Gui as GUI
-from Dependencies.Common.Stored import Done_Msg2, Exec_Msg1,Exiting_Msg1, InpMsg, Invalid_Msg1, InpReturn, Done_Msg, Exec_Msg,Exec_Failed_Msg2,Exiting_Msg
+from Dependencies.Common.Stored import InpMsg,InpReturn,Done_Msg,Exec_Msg,Exec_Failed_Msg,Exiting_Msg
 import time
 from Dependencies.Scripts import Dns_Lookup as Dns_Lookup
 from Dependencies.Scripts import IP_Show as IP_Show
-from Dependencies.Common.Stored import Clear,Verf_Output
+from Dependencies.Common.Stored import Clear,Verf_Output,Pass_Handler
 
 #---------GLOBAL COMMANDS----------------
 def Handle_Cmd(cmd):
     Main_Inp = cmd.strip().lower()
 
-    #----------Exit ----------------------
+    #----------Exit---------------------
     if Main_Inp == ("exit"):
         print(Exiting_Msg)
         Verf_Output()
@@ -22,7 +22,8 @@ def Handle_Cmd(cmd):
 
     #---------GUI BOOT----------------    
     if Main_Inp == "gui":
-        print(Exec_Msg1)
+        Pass_Handler()
+        print(Exec_Msg)
         time.sleep(0.5)
         Clear()
         GUI.Open_GUI()
@@ -30,22 +31,26 @@ def Handle_Cmd(cmd):
     
     #-------IP OUTPUT------------------   
     if Main_Inp == ("ip"):
+        Pass_Handler()
         IP_Show.IP_Show()
         return True
 
     #-------DNS LOOKUP------------------
     if Main_Inp == ("dns"):
-        Dns_Lookup.Dns_Main(Main_Inp, Done_Msg2)
+        Pass_Handler()
+        Dns_Lookup.Dns_Main(Main_Inp, Done_Msg)
         return True
 
     #--------TCP SCAN------------------
     if Main_Inp == ("tcp"):
+        Pass_Handler()
         subprocess.run('nmap -p 1-65535 localhost', shell=True)
         time.sleep(5)
         return True
     
     #--------PASS GEN------------------
     if Main_Inp in ("pass", "passgen"):
+        Pass_Handler()
         Gen_Amount_Choice = input(InpMsg + "how much ")
         Gen_Amount = int(Gen_Amount_Choice)
         width = shutil.get_terminal_size().columns
@@ -89,19 +94,21 @@ def Handle_Cmd(cmd):
     
     #-------Terminal---------------------------
     if Main_Inp in ("term","terminal"):
+        Pass_Handler()
         subprocess.run("nohup ghostty",shell=True)
 
     #----------Tor-----------------------------
     if Main_Inp in ("tor","browser"):
+        Pass_Handler()
         try:
-           print(Exec_Msg1)
+           print(Exec_Msg)
            time.sleep(0.5)
            subprocess.run("nohup torbrowser-launcher",shell=True)
         except Exception:
-            print(Exec_Failed_Msg2)
+            print(Exec_Failed_Msg)
             return True
         else:
-            print(Done_Msg2)
+            print(Done_Msg)
             return True
         
     #---------Info-------------------
