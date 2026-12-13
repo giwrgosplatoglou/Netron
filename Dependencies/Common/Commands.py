@@ -183,7 +183,7 @@ def Handle_Cmd(cmd):
 
     #--------Jarvis AI--------------
     if Main_Inp in ("ai","jarvis"):
-        from Dependencies.Common.Ai.Agent import Jarvis_Cli
+        from Dependencies.Common.AI_Models.Jarvis import Jarvis_Cli
         Clear()
         Jarvis_Cli()
         time.sleep(5)

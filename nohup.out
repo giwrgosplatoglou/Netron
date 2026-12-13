@@ -5210,3 +5210,14 @@ phoenixInstaller: Phoenix is up to date
 [2026-12-13 21:05:07.538664 +02:00] WARN [updater]: Could not determine platform version
 distributionSwitch: the root launcher is capability version 0, and switching needs 1
 21:05:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+21:10:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+21:11:56.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
