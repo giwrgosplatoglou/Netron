@@ -1,11 +1,12 @@
-import subprocess
 import time
-import webbrowser
 from Dependencies.Common import Commands as Commands
-from Dependencies.Common.Commands import Clear
-from Dependencies.Common.Stored import InpMsg,Banners_Handler,Intro_Handler
+from Dependencies.Common.Handles import Clear
+from Dependencies.Common.Handles import Banners_Handler,Intro_Handler,Login_Handler
+from Dependencies.Common.Msg import InpMsg
 
 def Netron_Boot():
+    Clear()
+    Login_Handler()
     Clear()
     time.sleep(0.3)
     Intro_Handler()

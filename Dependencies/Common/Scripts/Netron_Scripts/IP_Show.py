@@ -1,5 +1,6 @@
 import subprocess
-from Dependencies.Common.Stored import InpReturn, Clear
+from Dependencies.Common.Msg import InpReturn
+from Dependencies.Common.Handles import Clear
 
 
 def IP_Show():

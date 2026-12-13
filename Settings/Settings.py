@@ -14,7 +14,7 @@ Clear_Loops_Enable = True#/False - Auto Clears Output
 
 
 #------------------Passwords--------------------------------------
-Password_Enable = True#/False - Password Verification For Some Commands
+Password_Enable = False#/True - Password Verification On Startup
 Netron_User_Password = ("netron") # User Password
 
 
@@ -23,7 +23,7 @@ Banner_Enable = True#/False - Enables Banner
 
 
 #--------------Themes------------------------
-Theme_Gradient = True#/False - Enables Gradient Theme
+Theme_Gradient = False#/True - Enables Gradient Theme
 #----------------------------------------------
 
 

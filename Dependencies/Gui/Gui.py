@@ -1,6 +1,12 @@
 import tkinter as tk
 from tkinter import messagebox
-from Dependencies.Common.Stored import Exec_Msg1,Exec_Msg, Exec_Failed_Msg1
+from Dependencies.Common.Msg import Exec_Msg1,Exec_Msg, Exec_Failed_Msg1
+
+
+def Commands():
+    messagebox.showinfo("Netron", "Network boot started.")
+
+
 def Open_GUI():
     try:
         print(Exec_Msg1)

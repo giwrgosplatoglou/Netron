@@ -4552,3 +4552,661 @@ distributionSwitch: the root launcher is capability version 0, and switching nee
 16:21:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
 16:26:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
 16:31:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:36:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:39:00.132 › Connecting to 'https://discord.com/api/v9/beaker' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:41:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:46:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:47:54.778 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = true
+16:47:55.081 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:47:57.828 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:48:22.564 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:51:43.314 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:54:38.670 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:54:40.794 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:54:42.036 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:01.217 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:01.988 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:07.557 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:43.313 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:49.592 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:52.408 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:54.657 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:56:55.155 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+blackbox: 12/13/2026, 4:56:56 PM GMT+2 14 window.close win2
+16:57:01.807 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+16:57:01.939 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+blackbox: 12/13/2026, 4:57:02 PM GMT+2 15 window.close win2
+16:57:33.124 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = false
+17:01:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:04:01.709 › [GatewaySocket] [RECONNECT] gateway requested I reconnect.
+17:04:01.711 › [GatewaySocket] Setting connection state to WILL_RECONNECT
+17:04:01.711 › [GatewaySocket] Setting connection state to CONNECTING
+17:04:01.711 › [GatewaySocket] [CONNECT] wss://gateway-us-east1-c.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+17:04:01.711 › Connecting to 'wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:04:02.045 › [GatewaySocket] [CONNECTED] wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 335 ms
+17:04:02.046 › [GatewaySocket] Setting connection state to RESUMING
+17:04:02.046 › [GatewaySocket] [RESUME] resuming session 2a19b50841db17f956d9821007f28fd1, seq: 2555
+17:04:02.046 › [GatewaySocket] [HELLO] via 
+gcp-us-east1-prd-c-5ddc5dc7fc-fthvx: 0, heartbeat interval: 41250, took 336 ms
+17:04:02.212 › [GatewaySocket] 
+gcp-us-east1-prd-c-5ddc5dc7fc-fthvx: 1.98
+|  id_created: 0
+|  session_lookup_time: 1.658
+|  session_lookup_finished: 0.008
+|  sessions-prd-gcp-us-east1-c-71: 0.022
+17:04:02.212 › [GatewaySocket] Setting connection state to SESSION_ESTABLISHED
+17:04:03.093 › [Flux] Dispatching CONNECTION_RESUMED
+17:04:03.095 › [GatewaySocket] [RESUMED] took 1385ms, replayed 0 events, new seq: 2557
+17:04:04.097 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:06:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:11:42.106 › Connecting to 'https://discord.com/api/v9/quests/get-decisions?placement=3&num_decisions_requested=1&client_heartbeat_session_id=5b5f22d9-c1d0-4a43-ac94-369bdd21c789&client_ad_session_id=47ec2045-057b-405d-8f35-3cae58b24815' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:11:42.207 › Connecting to 'https://discord.com/assets/version.stable.json?_=5990582' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-13 17:11:42.247929 +02:00] WARN [updater]: Could not determine platform version
+phoenixInstaller: Phoenix is up to date
+17:11:42.362 › [AutoUpdateManager] Phoenix update: updated
+[2026-12-13 17:11:42.382447 +02:00] WARN [updater]: Could not determine platform version
+distributionSwitch: the root launcher is capability version 0, and switching needs 1
+17:11:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:11:46.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:16:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:21:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:26:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:26:46.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:31:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+17:33:47.131 › Connecting to 'https://discord.com/api/v9/beaker' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:36:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:37:37.662 › Connecting to 'https://discord.com/api/v9/metrics/v2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:41:44.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:41:47.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:46:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:51:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:56:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+17:56:47.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:01:44.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:02:43.128 › [GatewaySocket] Setting connection state to WILL_RECONNECT
+18:02:43.128 › [GatewaySocket] [ACK TIMEOUT] reconnecting in 1.84 seconds.
+18:02:45.094 › [GatewaySocket] Setting connection state to CONNECTING
+18:02:45.094 › [GatewaySocket] [CONNECT] wss://gateway-us-east1-c.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+18:02:45.095 › Connecting to 'wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:02:59.773 › [GatewaySocket] [CONNECTED] wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 14680 ms
+18:02:59.774 › [GatewaySocket] Setting connection state to RESUMING
+18:02:59.776 › [GatewaySocket] [RESUME] resuming session 2a19b50841db17f956d9821007f28fd1, seq: 4403
+18:02:59.776 › [GatewaySocket] [HELLO] via 
+gcp-us-east1-prd-c-5ddc5dc7fc-f4q56: 0, heartbeat interval: 41250, took 14681 ms
+18:03:00.307 › [GatewaySocket] Performing an expedited heartbeat reason: network detected offline.
+18:03:02.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:03:03.429 › [GatewaySocket] Performing an expedited heartbeat reason: network detected online.
+18:03:03.430 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:03:09.094 › [GatewaySocket] Setting connection state to WILL_RECONNECT
+18:03:09.094 › [GatewaySocket] [ACK TIMEOUT] reconnecting in 2.50 seconds.
+18:03:12.094 › [GatewaySocket] Setting connection state to CONNECTING
+18:03:12.094 › [GatewaySocket] [CONNECT] wss://gateway-us-east1-c.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+18:03:12.095 › Connecting to 'wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:03:12.620 › [GatewaySocket] [CONNECTED] wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 527 ms
+18:03:12.621 › [GatewaySocket] Setting connection state to RESUMING
+18:03:12.621 › [GatewaySocket] [RESUME] resuming session 2a19b50841db17f956d9821007f28fd1, seq: 4403
+18:03:12.621 › [GatewaySocket] [HELLO] via 
+gcp-us-east1-prd-c-5ddc5dc7fc-5742x: 0, heartbeat interval: 41250, took 528 ms
+18:03:15.093 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:04:09.094 › [GatewaySocket] Setting connection state to WILL_RECONNECT
+18:04:09.094 › [GatewaySocket] [ACK TIMEOUT] reconnecting in 3.57 seconds.
+18:04:13.094 › [GatewaySocket] Setting connection state to CONNECTING
+18:04:13.095 › [GatewaySocket] [CONNECT] wss://gateway-us-east1-c.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+18:04:13.127 › Connecting to 'wss://gateway-us-east1-c.discord.gg/?encoding=etf&v=9&compress=zstd-stream' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:04:43.125 › [GatewaySocket] Setting connection state to WILL_RECONNECT
+18:04:43.125 › [GatewaySocket] [WS CLOSED] (false, 0, The connection timed out after 30030 ms - did not receive OP_HELLO in time.) retrying in 7.04 seconds.
+18:04:51.093 › [GatewaySocket] Setting connection state to CONNECTING
+18:04:51.093 › [GatewaySocket] [CONNECT] wss://gateway.discord.gg, encoding: etf, version: 9, compression: zstd-stream
+18:04:51.094 › Connecting to 'wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:04:53.917 › [GatewaySocket] [CONNECTED] wss://gateway.discord.gg/?encoding=etf&v=9&compress=zstd-stream in 2824 ms
+18:04:53.917 › [GatewaySocket] Setting connection state to RESUMING
+18:04:53.918 › [GatewaySocket] [RESUME] resuming session 2a19b50841db17f956d9821007f28fd1, seq: 4403
+18:04:53.918 › [GatewaySocket] [HELLO] via 
+gcp-us-east1-prd-d-6bcdb99b59-n87mr: 0, heartbeat interval: 41250, took 2824 ms
+18:04:54.968 › [GatewaySocket] Performing an expedited heartbeat reason: network detected offline.
+18:04:56.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:04:58.094 › [GatewaySocket] Performing an expedited heartbeat reason: network detected online.
+18:04:59.273 › [GatewaySocket] Expedited heartbeat succeeded
+18:04:59.284 › [GatewaySocket] [INVALID_SESSION]
+18:04:59.285 › [ConnectionStore] handleIdentify called [object Object]
+18:04:59.285 › [GatewaySocket] Setting connection state to IDENTIFYING
+18:04:59.290 › [GatewaySocket] [IDENTIFY]
+18:05:01.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:02.346 › [GatewaySocket] [READY] took 11252ms, as ab97ea1b7ddc39cb794a60ceeea37eaf
+18:05:02.346 › [GatewaySocket] 
+gcp-us-east1-prd-d-6bcdb99b59-n87mr: 2418.887
+|  id_created: 0.34
+|  session_lookup_time: 0.844
+|  session_lookup_finished: 0.027
+|  sessions-prd-gcp-us-east1-d-47: 2400.904
+|  |  start_session: 2364.692
+|  |  |  prd-rpc-84db4c8c86-tjh6n: 390.083
+|  |  |  |  get_user: 21.574
+|  |  |  |  video_guard_notice: 1.616
+|  |  |  |  get_guilds: 29.049
+|  |  |  |  user_settings_proto: 13.675
+|  |  |  |  relationships: 235.474
+|  |  |  |  game_relationships: 0.019
+|  |  |  |  friend_suggestion: 0.032
+|  |  |  |  connections: 0.025
+|  |  |  |  serialized_read_states: 0.014
+|  |  |  |  send_scheduled_deletion_message: 0.014
+|  |  |  |  sanitize_premium_perks: 0.011
+|  |  |  |  guild_join_requests: 0.012
+|  |  |  |  user_guild_settings: 0.012
+|  |  |  |  serialized_private_channels: 0.018
+|  |  |  |  user_segments: 0.019
+|  |  |  |  blocker_ids: 0.012
+|  |  |  |  affine_user_ids: 0.044
+|  |  |  |  experiments: 12.241
+|  |  |  |  required_action: 0.039
+|  |  |  |  authorized_ip_coro: 0.028
+|  |  |  |  pending_payments: 13.547
+|  |  |  |  apex_experiments: 1810.473
+|  |  |  |  sessions_experiments: 0.023
+|  |  |  |  played_application_ids: 0.025
+|  |  |  |  linked_users: 0.025
+|  |  |  |  interested_user_ids: 0.017
+|  |  |  |  ad_personalization_toggles_disabled: 0.016
+|  |  |  |  regional_feature_config: 0.016
+|  |  |  |  swp_message_promotion_locked: 0.014
+|  |  |  |  swp_message_promotion_default_opted_out: 0.028
+|  |  starting_guild_connect: 0.065
+|  |  lobbies_started: 0.001
+|  |  presence_started: 0.274
+|  |  guilds_started: 0.798
+|  |  guilds_connect: 25.673
+|  |  presence_connect: 17.089
+|  |  connect_finished: 26.141
+|  |  build_ready: 8.011
+|  |  clean_ready: 0.005
+|  |  optimize_ready: 0.815
+|  |  split_ready: 0.102
+18:05:02.346 › [GatewaySocket] Setting connection state to SESSION_ESTABLISHED
+18:05:02.346 › [GatewaySocket] Updating resume url to wss://gateway-us-east1-d.discord.gg
+18:05:02.419 › [Flux] Dispatching CONNECTION_OPEN
+18:05:02.419 › [AuthenticationStore] handleConnectionOpen called [object Object]
+18:05:02.422 › [DatabaseManager] removing database (user: 954440852455976971, database: null)
+18:05:02.422 › [DatabaseManager] added database (954440852455976971 → null)
+18:05:02.440 › [NativeDispatchUtils] Tried getting Dispatch instance before instantiated
+18:05:02.505 › Connecting to 'https://status.discord.com/api/v2/scheduled-maintenances/upcoming.json' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:02.510 › [MessageActionCreators] Fetching messages for 1157617033727463434 between undefined and undefined. jump={"jumpType":"ANIMATED"}
+18:05:02.510 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages?limit=10' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:02.646 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:02.658 › [GatewaySocket] [READY_SUPPLEMENTAL] took 11564ms
+18:05:02.658 › [GatewaySocket] Setting connection state to SESSION_ESTABLISHED
+18:05:05.096 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.106 › Connecting to 'https://discord.com/api/v9/users/@me/billing/user-offer' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.108 › Connecting to 'https://discord.com/api/v9/users/@me/collectibles-marketing?platform=0' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.109 › Connecting to 'https://discord.com/api/v9/collectibles-collection-sequenced-offers' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.111 › Connecting to 'https://cdn.discordapp.com/changelogs/config_0.json?x=1' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.114 › Connecting to 'https://discord.com/api/v9/users/@me/saved-messages?bookmark_ids=true' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.117 › Connecting to 'https://discord.com/api/v9/clips/autoclips/game-capabilities/1158877933042143272' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.119 › Connecting to 'https://discord.com/api/v9/clips/autoclips/game-capabilities/356875988589740042' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.119 › Connecting to 'https://discord.com/api/v9/clips/autoclips/game-capabilities/356877880938070016' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.122 › Connecting to 'https://discord.com/api/v9/partner-sdk/storefront-config' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:06.339 › Connecting to 'https://discord.com/assets/version.stable.json?_=5990593' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-13 18:05:06.379098 +02:00] WARN [updater]: Could not determine platform version
+phoenixInstaller: Phoenix is up to date
+18:05:06.494 › [AutoUpdateManager] Phoenix update: updated
+[2026-12-13 18:05:06.513141 +02:00] WARN [updater]: Could not determine platform version
+distributionSwitch: the root launcher is capability version 0, and switching needs 1
+18:05:06.579 › [MessageActionCreators] Fetched 10 messages for 1157617033727463434 isBefore:false isAfter:false
+18:05:06.582 › [ChannelMessages] loadComplete: resetting state for channelId=1157617033727463434, sending.length=0
+18:05:08.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:10.100 › Connecting to 'https://discord.com/api/v9/quests/@me' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:13.095 › Connecting to 'https://discord.com/api/v9/quests/get-decisions?placement=3&num_decisions_requested=1&client_ad_session_id=7ba54586-692a-4d73-a8dc-0e72ad0f7d61' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:32.127 › Connecting to 'https://latency.discord.media/rtc?v=2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:05:32.292 › [RTCLatencyTestManager] RTC region latency test completed, ranked regions are:  warsaw,bucharest,marseille,milan,tel-aviv
+18:10:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:47.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:53.100 › [libdiscore] [NETWORK] Sending GET request to https://cdn.discordapp.com/bad-domains/current_revision.txt
+18:11:53.106 › Connecting to 'https://cdn.discordapp.com/bad-domains/current_revision.txt' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:53.106 › Connecting to 'https://cdn.discordapp.com/bad-domains/current_revision.txt' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:53.145 › [libdiscore] [NETWORK] Completed GET request to https://cdn.discordapp.com/bad-domains/current_revision.txt with status: 200
+18:11:53.146 › [libdiscore] [BlockedDomainsStore] Fetching delta between revisions 3358 -> 3359
+18:11:53.147 › [libdiscore] [NETWORK] Sending GET request to https://discord.com/bad-hash-delta
+18:11:53.147 › Connecting to 'https://discord.com/bad-hash-delta?revision=3358&targetRevision=3359' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:53.147 › Connecting to 'https://discord.com/bad-hash-delta?revision=3358&targetRevision=3359' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:11:53.177 › [libdiscore] [NETWORK] Completed GET request to https://discord.com/bad-hash-delta with status: 200
+18:11:53.179 › [libdiscore] [BlockedDomainsStore] Adding 1 hashes, removing 0 hashes
+18:11:53.186 › [libdiscore] [Cache] Set cache for key: blocked_domains_state
+18:11:53.186 › [libdiscore] [BlockedDomainsStore] Successfully fetched blocked domains
+18:15:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:20:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:25:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:26:48.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:40.745 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = true
+18:28:40.940 › Connecting to 'https://discord.com/api/v9/content-inventory/users/@me?for_game_profile=false&feature=inbox' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:40.968 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:42.880 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:42.978 › [discord_protos.discord_users.v1.FrecencyUserSettings] Loading proto
+18:28:42.979 › Connecting to 'https://discord.com/api/v9/users/@me/settings-proto/2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:44.325 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:44.325 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:45.615 › [MessageQueue] Queueing message to be sent LogId:4536
+18:28:45.616 › [MessageQueue] Draining message from queue LogId:4536 QueueLength: 0
+18:28:45.616 › [MessageQueue] Draining Message Queue with:  0
+18:28:45.617 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:45.810 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:46.036 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:46.213 › [MessageQueue] Queueing message to be sent LogId:5984
+18:28:46.247 › [MessageQueue] Finished draining message from queue LogId:4536 QueueLength: 1
+18:28:46.255 › [MessageQueue] Draining message from queue LogId:5984 QueueLength: 0
+18:28:46.255 › [MessageQueue] Draining Message Queue with:  0
+18:28:46.256 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:46.402 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:46.542 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:46.661 › [MessageQueue] Queueing message to be sent LogId:1856
+18:28:46.866 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:47.077 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:47.099 › [MessageQueue] Finished draining message from queue LogId:5984 QueueLength: 1
+18:28:47.100 › [MessageQueue] Draining message from queue LogId:1856 QueueLength: 0
+18:28:47.100 › [MessageQueue] Draining Message Queue with:  0
+18:28:47.100 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:47.213 › [MessageQueue] Queueing message to be sent LogId:831
+18:28:47.617 › [MessageQueue] Finished draining message from queue LogId:1856 QueueLength: 1
+18:28:47.619 › [MessageQueue] Draining message from queue LogId:831 QueueLength: 0
+18:28:47.619 › [MessageQueue] Draining Message Queue with:  0
+18:28:47.620 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:48.145 › [MessageQueue] Finished draining message from queue LogId:831 QueueLength: 0
+18:28:49.918 › [MessageQueue] Queueing message to be sent LogId:9431
+18:28:49.919 › [MessageQueue] Draining message from queue LogId:9431 QueueLength: 0
+18:28:49.919 › [MessageQueue] Draining Message Queue with:  0
+18:28:49.919 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:28:50.411 › [MessageQueue] Finished draining message from queue LogId:9431 QueueLength: 0
+18:29:10.223 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:10.869 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:14.625 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:15.651 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:17.616 › [Clips] decider: clear() called — currentSessionGameKey=null currentSessionId=undefined pendingSessionGameKey=null candidates=0
+18:29:17.638 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:17.669 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:17.706 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:17.784 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.376 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/call/ring' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.410 › Loading the script 'https://discord.com/assets/280574.de2430d5027de189.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.412 › Loading the script 'https://discord.com/assets/113561.1fb6bfa2e3adb0eb.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.415 › Loading the script 'https://discord.com/assets/368991.1e24b637c4b84f24.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.417 › Loading the script 'https://discord.com/assets/494925.ee75ee33990944e0.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.419 › Loading the script 'https://discord.com/assets/593779.1c3ebd5c012cf00f.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.420 › Loading the script 'https://discord.com/assets/918221.20f0caa6b94c3ff3.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.422 › Loading the script 'https://discord.com/assets/656997.ccd66980edb21ef9.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.423 › Loading the script 'https://discord.com/assets/828849.53832a6bf60e8c85.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.425 › Loading the script 'https://discord.com/assets/944121.d3ff1d7af1ff37a3.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.426 › Loading the script 'https://discord.com/assets/655282.fd62b7c819d6884a.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.428 › Loading the script 'https://discord.com/assets/375971.dde340673e33e8bc.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.429 › Loading the script 'https://discord.com/assets/792818.b59a378f2031aafd.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.431 › Loading the script 'https://discord.com/assets/352694.226fbb115c89e586.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.432 › Loading the script 'https://discord.com/assets/460582.e42ba220ca15dc61.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.433 › Loading the script 'https://discord.com/assets/477751.d352a219e1b76b5c.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.435 › Loading the script 'https://discord.com/assets/245851.b7a2ada29da2ed51.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.436 › Loading the script 'https://discord.com/assets/103377.b99fbbb9bdf01962.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.438 › Loading the script 'https://discord.com/assets/655910.924cb7449c1af08c.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.440 › Loading the script 'https://discord.com/assets/915595.3a51783f7cb92efc.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.441 › Loading the script 'https://discord.com/assets/188526.2a5be813e12a2c2b.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.443 › Loading the script 'https://discord.com/assets/770583.0b7c3e0f54f1068e.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.445 › Loading the script 'https://discord.com/assets/907467.720969fc4606d1f8.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.446 › Loading the script 'https://discord.com/assets/43853.b7310588d0b44aef.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.447 › Loading the script 'https://discord.com/assets/102170.c3dda0a0cdfa7dbf.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.447 › Loading the script 'https://discord.com/assets/28094.b18b10b04c9db34c.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.448 › Loading the script 'https://discord.com/assets/371547.e1aa3baef2988b51.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.449 › Loading the script 'https://discord.com/assets/389684.5d44d9306a4a5722.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.450 › Loading the script 'https://discord.com/assets/08a829ca61b58f9a.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.450 › Loading the script 'https://discord.com/assets/7b448d1e27df1723.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.451 › Loading the script 'https://discord.com/assets/021aeb4a48ed4e39.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.451 › Loading the script 'https://discord.com/assets/0442771de25dcfa6.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.452 › Loading the script 'https://discord.com/assets/5832540f25d275e5.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.452 › Loading the script 'https://discord.com/assets/74c902ed8ed8370b.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.453 › Loading the script 'https://discord.com/assets/e5468cf435c99b85.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.453 › Loading the script 'https://discord.com/assets/74ee3e64a2496810.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.454 › Loading the script 'https://discord.com/assets/7a0cd749050139ab.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.455 › Loading the script 'https://discord.com/assets/40cb11118c4ed452.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.455 › Loading the script 'https://discord.com/assets/13d0e6ebdd618203.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.456 › Loading the script 'https://discord.com/assets/8e726568e3716997.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.456 › Loading the script 'https://discord.com/assets/cf68d5c8ca0d0893.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.456 › Loading the script 'https://discord.com/assets/b8c75e7a8fea5b7f.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.457 › Loading the script 'https://discord.com/assets/9857b6f6422a88fd.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.458 › Loading the script 'https://discord.com/assets/fa8ed2f4bf22bdeb.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.458 › Loading the script 'https://discord.com/assets/0fc9b080d27d2951.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.458 › Loading the script 'https://discord.com/assets/2c3f1b68ed43e9bf.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.459 › Loading the script 'https://discord.com/assets/06e4f23a6af5f1cb.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.459 › Loading the script 'https://discord.com/assets/6454a8f4e5fa2826.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.460 › Loading the script 'https://discord.com/assets/50a3948d70a10ada.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.461 › Loading the script 'https://discord.com/assets/8738f36b81455a9f.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.461 › Loading the script 'https://discord.com/assets/b999d89c13130729.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.462 › Loading the script 'https://discord.com/assets/bbabc1cdb34f841b.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.462 › Loading the script 'https://discord.com/assets/3fc0770300bc66f7.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.463 › Loading the script 'https://discord.com/assets/1b7bf74b1323bfce.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.463 › Loading the script 'https://discord.com/assets/68d3e8e7a9a7af19.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.464 › Loading the script 'https://discord.com/assets/e99e1c46afd2a980.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.464 › Loading the script 'https://discord.com/assets/28a4a45782dc4b3b.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.465 › Loading the script 'https://discord.com/assets/75b62b332f28399e.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.465 › Loading the script 'https://discord.com/assets/5887a27c6c4a2fb6.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.466 › Loading the script 'https://discord.com/assets/3ff0af7259db8412.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.466 › Loading the script 'https://discord.com/assets/f5cb317f0d85d6c7.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.467 › Loading the script 'https://discord.com/assets/9a96857b26ab7996.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.467 › Loading the script 'https://discord.com/assets/c54783b82ed8b713.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.468 › Loading the script 'https://discord.com/assets/2c16816af16b00ac.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.468 › Loading the script 'https://discord.com/assets/b81a39e529991153.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.469 › Loading the script 'https://discord.com/assets/19d6fe7b8879415a.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.469 › Loading the script 'https://discord.com/assets/9930c6fbb7a44ddf.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.470 › Loading the script 'https://discord.com/assets/905e99b39f25571d.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.470 › Loading the script 'https://discord.com/assets/9e5f77a534500402.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.470 › Loading the script 'https://discord.com/assets/a235edc7e8be4b27.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.471 › Loading the script 'https://discord.com/assets/8b4093df754f55dd.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.472 › Loading the script 'https://discord.com/assets/809be18f877f9fe5.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.472 › Loading the script 'https://discord.com/assets/d93513b184c891d2.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.472 › Loading the script 'https://discord.com/assets/aab3f2bf0b842828.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.473 › Loading the script 'https://discord.com/assets/ee790ed3101d08ac.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.473 › Loading the script 'https://discord.com/assets/facf2743475cde9a.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.474 › Loading the script 'https://discord.com/assets/9b581b1d8f71d8dd.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.486 › Loading the script 'https://discord.com/assets/d33c4fa8929756cf.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.486 › Loading the script 'https://discord.com/assets/d7dd49920dc32a96.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.487 › Loading the script 'https://discord.com/assets/edf39dcc3e238de0.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.488 › Loading the script 'https://discord.com/assets/c2adda2c2c609dbf.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.492 › Loading the script 'https://discord.com/assets/88398ce4e5d16d9a.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.493 › Connecting to 'https://discord.com/api/v9/activities/shelf' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.651 › [RTCControlSocket(default)] [CONNECT] wss://eeu.discord.media:443/1157617033727463434/
+18:29:18.652 › Connecting to 'wss://eeu.discord.media/1157617033727463434/?v=9' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.652 › [RTCConnection(1157617033727463434, default)] Connecting to RTC server wss://eeu.discord.media:443/1157617033727463434/, rtc-connection-id: 6a1100a3-53bc-4d97-b0a4-32f145006f58, channel: 1157617033727463434(1)
+18:29:18.652 › [RTCConnection(1157617033727463434, default)] RTC connection state: AWAITING_ENDPOINT => CONNECTING
+18:29:18.821 › Connecting to 'https://discord.com/api/v9/applications/public?application_ids=1124351901702570034&application_ids=1328876348361412619&application_ids=1257819671114289184&application_ids=1402418703554842694&application_ids=1428186199440228452&application_ids=1314395942253756416&application_ids=1314682894106497096&application_ids=1505320535268261888&application_ids=1166979555806949406&application_ids=1121201675240210523&application_ids=1468082130474111047&application_ids=1437509662303059998&application_ids=1461154307171811401' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.822 › Connecting to 'https://discord.com/api/v9/activities/shelf' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:18.993 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.071 › [RTCConnection(1157617033727463434, default)] Connected to RTC server.
+18:29:19.071 › [RTCControlSocket(default)] [CONNECTED] wss://eeu.discord.media:443/1157617033727463434/ in 420 ms
+18:29:19.072 › [RTCConnection(1157617033727463434, default)] RTC connection state: CONNECTING => AUTHENTICATING
+18:29:19.073 › [RTCControlSocket(default)] [HELLO] heartbeat interval: 13750, version: 9, took 422 ms
+18:29:19.073 › [RTCControlSocket(default)] Starting heartbeat with interval: 13750
+18:29:19.144 › [RTCControlSocket(default)] [READY] took 492 ms
+18:29:19.144 › [RTCConnection(1157617033727463434, default)] RTC connection state: AUTHENTICATING => RTC_CONNECTING
+18:29:19.147 › [Connection(default)] Creating connection to 34.0.240.36:50005 with audio ssrc: 1711473039
+18:29:19.152 › [Connection(default)] updateVideoQuality: {"remoteSinkWantsMaxFramerate":30}
+18:29:19.154 › [Connection(default)] updateVideoQuality: {"encodingVideoWidth":1280,"encodingVideoHeight":720,"encodingVideoFrameRate":30,"captureVideoFrameRate":30,"remoteSinkWantsMaxFramerate":30,"remoteSinkWantsPixelCount":921600,"encodingVideoBitRate":2500000,"encodingVideoMinBitRate":150000,"encodingVideoMaxBitRate":2500000,"streamParameters":[{"type":"video","active":false,"rid":"100","ssrc":1711473040,"rtxSsrc":1711473041,"quality":100,"maxBitrate":2500000,"maxFrameRate":30,"maxResolution":{"type":"fixed","width":1280,"height":720},"minBitrate":150000,"targetBitrate":0,"maxPixelCount":921600}]}
+18:29:19.155 › [Connection(default)] updateVideoQuality: {"remoteSinkWantsPixelCount":921600,"remoteSinkWantsMaxFramerate":30,"encodingVideoMinBitRate":150000,"encodingVideoMaxBitRate":2500000,"encodingVideoBitRate":2500000,"streamParameters":[{"type":"video","active":false,"rid":"100","ssrc":1711473040,"rtxSsrc":1711473041,"quality":100,"maxBitrate":2500000,"maxFrameRate":30,"maxResolution":{"type":"fixed","width":1280,"height":720},"minBitrate":150000,"targetBitrate":0,"maxPixelCount":921600}]}
+18:29:19.176 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.220 › [Connection(default)] Connected with local address 94.66.136.96:45438 and protocol: udp
+18:29:19.222 › [Connection(default)] Available engine codecs: "[{\"codec\":\"AV1\",\"decode\":true,\"encode\":false},{\"codec\":\"H264\",\"decode\":true,\"encode\":true},{\"codec\":\"H265\",\"decode\":true,\"encode\":true},{\"codec\":\"VP8\",\"decode\":true,\"encode\":true}]\n"
+18:29:19.222 › [Connection(default)] Experimental codecs: [{"name":"AV1","encode":true,"decode":true},{"name":"H265","encode":true,"decode":false}]
+18:29:19.223 › [Connection(default)] Audio codecs: opus
+18:29:19.223 › [Connection(default)] Video codecs: AV1[encode: false, decode: true],H265[encode: true, decode: false],H264[encode: true, decode: true],VP8[encode: true, decode: true]
+18:29:19.224 › [Connection(default)] Encryption modes: aead_aes256_gcm_rtpsize,aead_aes256_gcm,aead_xchacha20_poly1305_rtpsize,xsalsa20_poly1305_lite_rtpsize,xsalsa20_poly1305_lite,xsalsa20_poly1305_suffix,xsalsa20_poly1305
+18:29:19.225 › [Connection(default)] Connection state change: CONNECTING => CONNECTED
+18:29:19.225 › [RTCConnection(1157617033727463434, default)] RTC media connection state change: RTC_CONNECTING => CONNECTED
+18:29:19.226 › [RTCConnection(1157617033727463434, default)] RTC connection state: RTC_CONNECTING => RTC_CONNECTED
+18:29:19.227 › Connecting to 'https://discord.com/api/v9/soundboard-sounds/catalog' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.232 › [RTCConnection(1157617033727463434, default)] RTC connected to media server: 34.0.240.36:50005
+18:29:19.233 › [RTCConnection(1157617033727463434, default)] Sending UDP info to RTC server. [object Object] skip_silent_delay_estimator_ffts,fixed_keyframe_interval
+18:29:19.251 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.321 › [RTCConnection(1157617033727463434, default)] Setting media-session-id: 414172836bdaee32661bda4a2e86fa6d for rtc-connection-id: 6a1100a3-53bc-4d97-b0a4-32f145006f58
+18:29:19.321 › [Connection(default)] Selected encryption mode: aead_aes256_gcm_rtpsize
+18:29:19.322 › [RTCConnection(1157617033727463434, default)] DAVE protocol init with protocol version: 1
+18:29:19.324 › [Connection(default)] DAVE protocol state update: {"version":1,"epochAuthenticator":""}
+18:29:19.324 › [RTCConnection(1157617033727463434, default)] Got MLS key package, sending to RTC server
+18:29:19.325 › [RTCControlSocket(default)] Sending MLS key package
+18:29:19.327 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.355 › [RTCConnection(1157617033727463434, default)] Remote media sink wants: {"any":100}
+18:29:19.356 › [Connection(default)] updateVideoQuality: {"remoteSinkWantsPixelCount":921600,"remoteSinkWantsMaxFramerate":30,"encodingVideoMinBitRate":150000,"encodingVideoMaxBitRate":2500000,"encodingVideoBitRate":2500000,"streamParameters":[{"type":"video","active":false,"rid":"100","ssrc":1711473040,"rtxSsrc":1711473041,"quality":100,"maxBitrate":2500000,"maxFrameRate":30,"maxResolution":{"type":"fixed","width":1280,"height":720},"minBitrate":150000,"targetBitrate":0,"maxPixelCount":921600}]}
+18:29:19.358 › [RTCConnection(1157617033727463434, default)] Received MLS external sender package
+18:29:19.467 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:19.851 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:20.246 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:20.350 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:20.768 › [InputWatcher] Silence: false
+18:29:29.909 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:32.823 › [RTCControlSocket(default)] Sending heartbeat with last received sequence number: 1
+18:29:32.897 › [RTCControlSocket(default)] Heartbeat ACK received
+18:29:33.070 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:33.328 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:34.060 › [RTCConnection(1157617033727463434, default)] Destroy RTCConnection
+18:29:34.062 › [RTCControlSocket(default)] CLOSE
+18:29:34.063 › [RTCConnection(1157617033727463434, default)] Disconnected from RTC server, clean: true, code: 1000, reason: Force Close, state: RTC_CONNECTED
+18:29:34.064 › [Connection(default)] Connection state change: CONNECTED => DISCONNECTED
+18:29:34.064 › [RTCConnection(1157617033727463434, default)] RTC media connection state change: RTC_CONNECTED => DISCONNECTED
+18:29:34.065 › [RTCConnection(1157617033727463434, default)] RTC connection state: RTC_CONNECTED => RTC_DISCONNECTED
+18:29:34.065 › [Connection(default)] Connection state change: DISCONNECTED => DISCONNECTED
+18:29:34.065 › [RTCConnection(1157617033727463434, default)] RTC media connection state change: RTC_DISCONNECTED => DISCONNECTED
+18:29:34.065 › [RTCConnection(1157617033727463434, default)] RTC connection state: RTC_DISCONNECTED => RTC_DISCONNECTED
+18:29:34.065 › [RTCConnection(1157617033727463434, default)] RTC connection state: RTC_DISCONNECTED => DISCONNECTED
+18:29:34.066 › [Clips] decider: clear() called — currentSessionGameKey=null currentSessionId=undefined pendingSessionGameKey=null candidates=0
+18:29:34.154 › [RTCConnection(1157617033727463434, default)] Error: codec survey is not available
+18:29:34.154 › [RTCConnection(1157617033727463434, default)] [VOICE_DISCONNECT] krisp_nc_model: krisp-nc-o-med-v7.kef
+18:29:34.292 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:34.344 › [MessageQueue] Queueing message to be sent LogId:8687
+18:29:34.344 › [MessageQueue] Draining message from queue LogId:8687 QueueLength: 0
+18:29:34.344 › [MessageQueue] Draining Message Queue with:  0
+18:29:34.345 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:34.807 › [MessageQueue] Finished draining message from queue LogId:8687 QueueLength: 0
+18:29:37.436 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:29:37.699 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:30:07.624 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:34:00.324 › Connecting to 'https://discord.com/api/v9/beaker' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:35:07.624 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:17.031 › [Routing/Utils] transitionTo - Transitioning to /channels/@me/1157617033727463434
+18:36:17.150 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581711357160722493/ack' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:17.248 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:17.389 › Loading the script 'https://discord.com/assets/6b50820454d24c65.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:17.605 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:17.766 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:20.353 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:21.629 › [MessageQueue] Queueing message to be sent LogId:2512
+18:36:21.629 › [MessageQueue] Draining message from queue LogId:2512 QueueLength: 0
+18:36:21.630 › [MessageQueue] Draining Message Queue with:  0
+18:36:21.631 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:22.013 › [MessageQueue] Finished draining message from queue LogId:2512 QueueLength: 0
+18:36:25.278 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:26.001 › Connecting to 'https://discord.com/api/v9/content-inventory/users/@me?refresh_token=eyJjcmVhdGVkX2F0IjogIjIwMjYtMTItMTNUMTY6Mjg6NDEuMjQwMjUxKzAwOjAwIiwgImNvbnRlbnRfaGFzaCI6ICJ6MTRTM0VvOFZ0bkhtV0xGaUtoOVljRC9YYUVMdWp5Q3Baek5FbUZ5ZDFRPSJ9&for_game_profile=false&feature=inbox' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:27.550 › [MessageQueue] Queueing message to be sent LogId:3411
+18:36:27.550 › [MessageQueue] Draining message from queue LogId:3411 QueueLength: 0
+18:36:27.550 › [MessageQueue] Draining Message Queue with:  0
+18:36:27.551 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:27.986 › [MessageQueue] Finished draining message from queue LogId:3411 QueueLength: 0
+18:36:36.367 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581711435115794453/ack' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:37.231 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:45.403 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:52.560 › ResizeObserver loop completed with undelivered notifications.
+18:36:53.522 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:55.704 › Loading the script 'https://discord.com/assets/8f4789068c0d4707.js' violates the following Content Security Policy directive: "script-src 'unsafe-inline' 'unsafe-eval'". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:58.525 › [MessageQueue] Queueing message to be sent LogId:5385
+18:36:58.526 › [MessageQueue] Draining message from queue LogId:5385 QueueLength: 0
+18:36:58.526 › [MessageQueue] Draining Message Queue with:  0
+18:36:58.527 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:36:58.570 › ResizeObserver loop completed with undelivered notifications.
+18:36:58.886 › [MessageQueue] Finished draining message from queue LogId:5385 QueueLength: 0
+18:37:06.129 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:06.182 › [MessageQueue] Queueing message to be sent LogId:8497
+18:37:06.182 › [MessageQueue] Draining message from queue LogId:8497 QueueLength: 0
+18:37:06.182 › [MessageQueue] Draining Message Queue with:  0
+18:37:06.182 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:06.580 › [MessageQueue] Finished draining message from queue LogId:8497 QueueLength: 0
+18:37:21.209 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:25.042 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:28.051 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581711650803810315/ack' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:28.145 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:31.431 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:37.661 › Connecting to 'https://discord.com/api/v9/metrics/v2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:41.381 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:45.965 › [MessageQueue] Queueing message to be sent LogId:7970
+18:37:45.965 › [MessageQueue] Draining message from queue LogId:7970 QueueLength: 0
+18:37:45.965 › [MessageQueue] Draining Message Queue with:  0
+18:37:45.967 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:37:46.496 › [MessageQueue] Finished draining message from queue LogId:7970 QueueLength: 0
+18:38:11.542 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:21.908 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:22.444 › [MessageQueue] Queueing message to be sent LogId:3388
+18:38:22.445 › [MessageQueue] Draining message from queue LogId:3388 QueueLength: 0
+18:38:22.445 › [MessageQueue] Draining Message Queue with:  0
+18:38:22.445 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:23.015 › [MessageQueue] Finished draining message from queue LogId:3388 QueueLength: 0
+18:38:27.457 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:41.045 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:48.226 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581711988420124844/ack' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:49.116 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:38:49.285 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:42.697 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:43.373 › ResizeObserver loop completed with undelivered notifications.
+18:39:43.378 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:48.826 › [MessageQueue] Queueing message to be sent LogId:3428
+18:39:48.826 › [MessageQueue] Draining message from queue LogId:3428 QueueLength: 0
+18:39:48.826 › [MessageQueue] Draining Message Queue with:  0
+18:39:48.827 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:48.883 › ResizeObserver loop completed with undelivered notifications.
+18:39:49.146 › [MessageQueue] Finished draining message from queue LogId:3428 QueueLength: 0
+18:39:56.236 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:58.784 › [MessageQueue] Queueing message to be sent LogId:617
+18:39:58.784 › [MessageQueue] Draining message from queue LogId:617 QueueLength: 0
+18:39:58.784 › [MessageQueue] Draining Message Queue with:  0
+18:39:58.784 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:39:59.126 › [MessageQueue] Finished draining message from queue LogId:617 QueueLength: 0
+18:40:06.241 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:13.086 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:31.978 › [Routing/Utils] transitionTo - Transitioning to /channels/@me/1157617033727463434
+18:40:32.106 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581712414276198431/ack' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:32.175 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:33.807 › Connecting to 'https://discord.com/api/v9/users/1157615378856431638/profile?type=sidebar&with_mutual_guilds=true&with_mutual_friends=true&with_mutual_friends_count=false' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:36.268 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:38.431 › [MessageQueue] Queueing message to be sent LogId:1040
+18:40:38.432 › [MessageQueue] Draining message from queue LogId:1040 QueueLength: 0
+18:40:38.432 › [MessageQueue] Draining Message Queue with:  0
+18:40:38.434 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:38.956 › [MessageQueue] Finished draining message from queue LogId:1040 QueueLength: 0
+18:40:43.067 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/typing' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:48.781 › [MessageQueue] Queueing message to be sent LogId:4874
+18:40:48.782 › [MessageQueue] Draining message from queue LogId:4874 QueueLength: 0
+18:40:48.782 › [MessageQueue] Draining Message Queue with:  0
+18:40:48.782 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:40:49.256 › [MessageQueue] Finished draining message from queue LogId:4874 QueueLength: 0
+18:41:03.650 › [MessageQueue] Draining message from queue LogId:undefined QueueLength: 0
+18:41:03.650 › [MessageQueue] Draining Message Queue with:  1
+18:41:03.652 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581712508941770898' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:41:03.994 › [MessageQueue] Finished draining message from queue LogId:undefined QueueLength: 0
+18:41:03.995 › [MessageActionCreators] Fetching messages for 1157617033727463434 between undefined and undefined. jump=undefined
+18:41:08.988 › Connecting to 'https://discord.com/api/v9/channels/1157617033727463434/messages/1581712414276198431/reactions/%E2%9C%85/%40me?location=Message%20Hover%20Bar&type=0' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:41:12.197 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:41:37.662 › Connecting to 'https://discord.com/api/v9/metrics/v2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:41:47.614 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:42:16.346 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:42:17.113 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:43:35.126 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:43:42.450 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:44:52.816 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:45:07.623 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:47:08.254 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:50:07.623 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:50:43.400 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:55:07.625 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:56:47.625 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+18:58:52.100 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:00:07.624 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:05:06.125 › Connecting to 'https://discord.com/api/v9/quests/get-decisions?placement=3&num_decisions_requested=1&client_heartbeat_session_id=862147df-64a0-4777-9e93-be2865bb800c&client_ad_session_id=e3efb281-3d1a-43e0-80ed-d5e377347393' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:05:06.240 › Connecting to 'https://discord.com/assets/version.stable.json?_=5990605' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-13 19:05:06.288989 +02:00] WARN [updater]: Could not determine platform version
+phoenixInstaller: Phoenix is up to date
+19:05:06.406 › [AutoUpdateManager] Phoenix update: updated
+[2026-12-13 19:05:06.427486 +02:00] WARN [updater]: Could not determine platform version
+distributionSwitch: the root launcher is capability version 0, and switching needs 1
+19:05:07.624 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:08:01.438 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:10:07.623 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:11:47.634 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:15:07.624 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:17:37.584 › Connecting to 'https://discord.com/api/v9/content-inventory/users/@me?refresh_token=eyJjcmVhdGVkX2F0IjogIjIwMjYtMTItMTNUMTY6MzY6MjYuNTUxNzQwKzAwOjAwIiwgImNvbnRlbnRfaGFzaCI6ICJZY3Nlcy9zNXJrQ24yV0lOSlc5TG83eUJUcnp4dzNlblFSUHVWVGZxdEhNPSJ9&for_game_profile=false&feature=inbox' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:17:37.685 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:18:17.181 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:18:19.805 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:20:03.363 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:20:07.614 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:21:15.593 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:21:16.484 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+blackbox: 12/13/2026, 7:21:16 PM GMT+2 16 window.close win2
+19:21:16.990 › Connecting to 'https://discord.com/error-reporting-proxy/web' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:21:16.991 › Connecting to 'https://discord.com/error-reporting-proxy/web' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:21:47.129 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = false
+19:25:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:26:49.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:30:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:35:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:35:13.141 › Connecting to 'https://discord.com/api/v9/beaker' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:40:09.109 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:41:50.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:45:09.096 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:50:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+19:55:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+19:56:51.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:00:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+20:05:07.105 › Connecting to 'https://discord.com/api/v9/quests/get-decisions?placement=3&num_decisions_requested=1&client_ad_session_id=cd3020a5-8e0c-4b4f-b696-f5debbe570ba' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:05:07.250 › Connecting to 'https://discord.com/assets/version.stable.json?_=5990617' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-13 20:05:07.296635 +02:00] WARN [updater]: Could not determine platform version
+phoenixInstaller: Phoenix is up to date
+20:05:07.404 › [AutoUpdateManager] Phoenix update: updated
+[2026-12-13 20:05:07.422311 +02:00] WARN [updater]: Could not determine platform version
+distributionSwitch: the root launcher is capability version 0, and switching needs 1
+20:05:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:07:13.124 › [discord_protos.discord_users.v1.FrecencyUserSettings] Scheduling save from markDirty
+20:07:13.124 › [discord_protos.discord_users.v1.FrecencyUserSettings] Persisting proto
+20:07:13.140 › Connecting to 'https://discord.com/api/v9/users/@me/settings-proto/2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:10:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+20:11:52.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:15:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:20:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:25:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:26:53.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:30:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:35:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Error: listen tcp 127.0.0.1:11434: bind: address already in use
+20:39:50.128 › Connecting to 'https://discord.com/api/v9/beaker' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:40:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+Launching './Browser/start-tor-browser --detach'...
+Tor Browser Launcher
+By Micah Lee & Tor Project, licensed under MIT
+version 0.3.9
+https://gitlab.torproject.org/tpo/applications/torbrowser-launcher/
+Launching Tor Browser.
+Running /home/gogos/.local/share/torbrowser/tbb/x86_64/tor-browser/start-tor-browser.desktop
+Discord 1.0.174
+Quitting secondary instance.
+20:40:32.638 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = true
+App ready
+(node:262517) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `Discord --trace-deprecation ...` to show where the warning was created)
+blackbox: 12/13/2026, 8:40:32 PM GMT+2 0 
+
+----------------------------------------------
+20:40:32.742 › Connecting to 'https://discord.com/api/v9/content-inventory/users/@me?refresh_token=eyJjcmVhdGVkX2F0IjogIjIwMjYtMTItMTNUMTc6MTc6MzcuODQ0NjE3KzAwOjAwIiwgImNvbnRlbnRfaGFzaCI6ICJCVXBxM1VsRzZBYUJ6SkNFM3gza1dITHIrYTA2SXhQTFhaUUJVRWJHbVJ3PSJ9&for_game_profile=false&feature=inbox' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:40:32.814 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:40:33.792 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+blackbox: 12/13/2026, 8:40:34 PM GMT+2 17 window.close win2
+20:41:05.124 › [WindowVisibilityVideoManager] Incoming video enabled changed, incomingVideoEnabled = false
+20:41:54.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:45:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:50:08.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:55:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:56:08.667 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:56:55.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+20:57:38.095 › Connecting to 'https://discord.com/api/v9/metrics/v2' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+21:00:09.095 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+21:05:07.104 › Connecting to 'https://discord.com/api/v9/quests/get-decisions?placement=3&num_decisions_requested=1&client_heartbeat_session_id=f5f701ce-b32e-4733-a7b0-05887c2e3fcd&client_ad_session_id=8f86046d-a2c1-4e8e-97a5-fe5efc8fbe33' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+21:05:07.374 › Connecting to 'https://discord.com/assets/version.stable.json?_=5990629' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
+[2026-12-13 21:05:07.421456 +02:00] WARN [updater]: Could not determine platform version
+phoenixInstaller: Phoenix is up to date
+21:05:07.521 › [AutoUpdateManager] Phoenix update: updated
+[2026-12-13 21:05:07.538664 +02:00] WARN [updater]: Could not determine platform version
+distributionSwitch: the root launcher is capability version 0, and switching needs 1
+21:05:09.094 › Connecting to 'https://discord.com/api/v9/science' violates the following Content Security Policy directive: "connect-src 'none'". The policy is report-only, so the violation has been logged but no further action has been taken.
