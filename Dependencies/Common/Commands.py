@@ -2,13 +2,15 @@ import sys
 import subprocess
 import time
 import shutil
-from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info,Main_Banner
+from Dependencies.Tui.Banners.Banner import Main_Banner_Atk, Main_Banner_Apps,Main_Banner_Info,Main_Banner,Main_Banner_Apps_More,Main_Banner_Gui
 from Dependencies.Gui import Gui as GUI
-from Dependencies.Common.Stored import InpMsg,InpReturn,Done_Msg,Exec_Msg,Exec_Failed_Msg,Exiting_Msg
+from Dependencies.Common.Stored import InpMsg,InpReturn,Done_Msg,Exec_Msg,Exec_Failed_Msg,Exiting_Msg,Banner_Handler
 import time
 from Dependencies.Scripts import Dns_Lookup as Dns_Lookup
 from Dependencies.Scripts import IP_Show as IP_Show
-from Dependencies.Common.Stored import Clear,Verf_Output,Pass_Handler
+from Dependencies.Common.Stored import Clear,Pass_Handler
+import webbrowser
+from Dependencies.Tui.Intros.Rainbow_Intro import Part_1,Part_2
 
 #---------GLOBAL COMMANDS----------------
 def Handle_Cmd(cmd):
@@ -17,17 +19,18 @@ def Handle_Cmd(cmd):
     #----------Exit---------------------
     if Main_Inp == ("exit"):
         print(Exiting_Msg)
-        Verf_Output()
         sys.exit(0)
 
-    #---------GUI BOOT----------------    
+    #---------GUI----------------    
     if Main_Inp == "gui":
         Pass_Handler()
         print(Exec_Msg)
         time.sleep(0.5)
         Clear()
         GUI.Open_GUI()
-        return True
+        Banner_Handler(Main_Banner_Gui)
+        while True:
+            Clear()
     
     #-------IP OUTPUT------------------   
     if Main_Inp == ("ip"):
@@ -81,45 +84,111 @@ def Handle_Cmd(cmd):
     #---------Scripts-----------------------
     if Main_Inp in ("scripts", "script"):
         Clear()
-        print(Main_Banner_Atk)
+        print(Main_Banner)
         input(InpReturn)
         return True
     
     #---------Apps---------------------------
     if Main_Inp in ("apps", "app"):
         Clear()
-        print(Main_Banner_Apps)
-        input(InpReturn)
+        Banner_Handler(Main_Banner_Apps)
+        Apps_Inp = input(InpMsg)
+        if Apps_Inp == ("more"):
+            Clear()
+            Banner_Handler(Main_Banner_Apps_More)
+            input(InpReturn)
         return True
+
+    if Main_Inp == ("steam"):
+        try:
+            Pass_Handler()
+            subprocess.run("nohup steam & disown",shell=True)
+        except Exception:
+            print(Exec_Failed_Msg + "Not Installed?")
+        else:
+            print(Done_Msg)
+            return True
+        
+    if Main_Inp in ("yt","youtube"):
+        try:
+            Pass_Handler()
+            webbrowser.open("youtube.com")
+        except Exception:
+            print(Exec_Failed_Msg + "No Browser?")
+        else:
+            print(Done_Msg)
+            return True
+
+    if Main_Inp in ("vscode","code","vs"):
+        try:
+            Pass_Handler()
+            subprocess.run("nohup code & disown",shell=True)
+        except Exception:
+            print(Exec_Failed_Msg + "Not Installed?")
+        else:
+            print(Done_Msg)
+            return True
+
+    if Main_Inp == ("discord"):
+        try:
+            Pass_Handler()
+            subprocess.run("nohup discord & disown",shell=True)
+        except Exception:
+            print(Exec_Failed_Msg + "Not Installed?")
+        else:
+            print(Done_Msg)
+            return True
+
+    if Main_Inp in ("browser","web"):
+        try:
+            Pass_Handler()
+            webbrowser.open("")
+        except Exception:
+            print(Exec_Failed_Msg + "No Browser?")
+        else:
+            print(Done_Msg)
+            return True
     
     #-------Terminal---------------------------
     if Main_Inp in ("term","terminal"):
-        Pass_Handler()
-        subprocess.run("nohup ghostty",shell=True)
-
+        try:
+           Pass_Handler()
+           subprocess.run("nohup kitty & disown",shell=True)
+        except Exception:
+            print(Exec_Failed_Msg + "Not Installed?")
+            return True
+        else:
+            print(Done_Msg)
+            return True
+  
     #----------Tor-----------------------------
     if Main_Inp in ("tor","browser"):
         Pass_Handler()
         try:
            print(Exec_Msg)
            time.sleep(0.5)
-           subprocess.run("nohup torbrowser-launcher",shell=True)
+           subprocess.run("nohup torbrowser-launcher & disown",shell=True)
         except Exception:
-            print(Exec_Failed_Msg)
+            print(Exec_Failed_Msg + "Not Installed?")
             return True
         else:
             print(Done_Msg)
             return True
         
     #---------Info-------------------
-    if Main_Inp == "info":
+    if Main_Inp == ("info"):
         Clear()
         print(Main_Banner_Info)
         input(InpReturn)
         return True
-    
+
+    if Main_Inp == ("banner"):
+        Clear()
+        print(Main_Banner)
+        input(InpReturn)
+
     #---------Back-----------
-    if Main_Inp == "back":
+    if Main_Inp == ("back"):
         import Netron
         Netron.Netron_Handler()
         return True

@@ -83,8 +83,8 @@ def render_eye_frame(
             ch = ASCII_RAMP[char_idx]
 
             r = int(35 + intensity * 220)
-            g = int((intensity ** 2.6) * 42)
-            b = int((intensity ** 3.0) * 32)
+            g = r
+            b = r
 
             row_chars.append(f"\033[38;2;{r};{g};{b}m{ch}")
 
